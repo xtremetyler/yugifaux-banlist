@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:08:01.306Z",
+  "updatedAt": "2026-11-30T15:09:18.044Z",
   "cards": [
     {
       "id": 384,
@@ -4673,6 +4673,25 @@
       "officialUrl": "https://ygoprodeck.com/card/drowning-mirror-force-4053",
       "addedAt": "2026-07-29 04:46:51",
       "changedAt": "2026-07-29 04:46:51"
+    },
+    {
+      "id": 900,
+      "name": "Drownveil Bakekujira",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Ritual Monster",
+      "monsterType": "Fiend",
+      "attribute": "WATER",
+      "levelRankLink": "Level 5",
+      "atk": "2800",
+      "def": "0",
+      "text": "You can Ritual Summon this card with a “Drownveil” card. You can discard this card; send 1 “Drownveil” Continuous Trap from your Deck to the GY. If this card is Special Summoned or Tributed: You can place 1 “Drownveil” Continuous Trap from your Deck or GY face-up in your Spell & Trap Zone. (Quick Effect): You can Tribute 1 “The Face of the Abyss” or 1 “Drownveil” Ritual Monster from your hand or field, then target 1 face-up card your opponent controls; negate its effects until the end of this phase. You can only use this effect of “Drownveil Bakekujira” once per turn.",
+      "clauses": 4,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162418,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162418.jpg",
+      "addedAt": "2026-11-30 15:09:15",
+      "changedAt": "2026-11-30 15:09:15"
     },
     {
       "id": 897,
