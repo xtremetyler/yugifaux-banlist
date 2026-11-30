@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:11:21.239Z",
+  "updatedAt": "2026-11-30T15:11:38.811Z",
   "cards": [
     {
       "id": 384,
@@ -4768,6 +4768,24 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162416.jpg",
       "addedAt": "2026-11-30 15:07:26",
       "changedAt": "2026-11-30 15:07:26"
+    },
+    {
+      "id": 905,
+      "name": "Drownveil Omen - Bottomless Ladle",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Trap Card",
+      "spellTrapType": "Continuous",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "You can only use each of the following effects of \"Drownveil Omen - Bottomless Ladle\" once per turn.\n● If you control a \"Drownveil\" Ritual Monster: You can target 1 face-up monster your opponent controls; for the rest of this turn after this effect resolves until after that target is used as Material to Special Summon a Monster(s) from the Extra Deck, your opponent cannot Special Summon a Monster(s) from the Extra Deck unless that target is used as 1 of the Materials\n● You can banish this card from your GY, then target 1 \"The Face of the Abyss\" in your GY or banishment; Special Summon it.",
+      "clauses": 3,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162424,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162424.jpg",
+      "addedAt": "2026-11-30 15:11:36",
+      "changedAt": "2026-11-30 15:11:36"
     },
     {
       "id": 902,
