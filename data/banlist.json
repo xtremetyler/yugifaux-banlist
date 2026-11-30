@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T14:04:50.791Z",
+  "updatedAt": "2026-11-30T15:06:28.684Z",
   "cards": [
     {
       "id": 384,
@@ -4673,6 +4673,25 @@
       "officialUrl": "https://ygoprodeck.com/card/drowning-mirror-force-4053",
       "addedAt": "2026-07-29 04:46:51",
       "changedAt": "2026-07-29 04:46:51"
+    },
+    {
+      "id": 896,
+      "name": "Drownveil Funayurei - Wreck Guide",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Effect Monster",
+      "monsterType": "Fiend",
+      "attribute": "WATER",
+      "levelRankLink": "Level 5",
+      "atk": "1000",
+      "def": "2000",
+      "text": "You can Tribute 1 “The Face of the Abyss” from your hand or field; Special Summon this card from your hand or GY, but banish it when it leaves the field. If this card is Normal or Special Summoned: You can target 1 “The Face of the Abyss” in your GY or banishment; Special Summon it. You can only use each effect of “Drownveil Funayurei - Wreck Guide” once per turn.",
+      "clauses": 3,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162414,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162414.jpg",
+      "addedAt": "2026-11-30 15:06:24",
+      "changedAt": "2026-11-30 15:06:24"
     },
     {
       "id": 616,
