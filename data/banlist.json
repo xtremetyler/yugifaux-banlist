@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:07:29.113Z",
+  "updatedAt": "2026-11-30T15:08:01.306Z",
   "cards": [
     {
       "id": 384,
@@ -4711,6 +4711,25 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162414.jpg",
       "addedAt": "2026-11-30 15:06:24",
       "changedAt": "2026-11-30 15:06:24"
+    },
+    {
+      "id": 899,
+      "name": "Drownveil Ikuchi",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Ritual Monster",
+      "monsterType": "Fiend",
+      "attribute": "WATER",
+      "levelRankLink": "Level 5",
+      "atk": "2500",
+      "def": "1000",
+      "text": "You can Ritual Summon this card with a “Drownveil” card. During the Main Phase (Quick Effect): You can Tribute 1 “The Face of the Abyss” or 1 “Drownveil” Ritual Monster from your hand or field, then target 1 monster your opponent controls; place it on the bottom of the deck. You can only use this effect of “Drownveil Ikuchi” once per turn. If this card is Special Summoned or Tributed: You can target 1 “Drownveil” Continuous Spell in your GY or banishment; add it to your hand.",
+      "clauses": 3,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162417,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162417.jpg",
+      "addedAt": "2026-11-30 15:07:58",
+      "changedAt": "2026-11-30 15:07:58"
     },
     {
       "id": 898,
