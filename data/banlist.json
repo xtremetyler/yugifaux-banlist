@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:11:38.811Z",
+  "updatedAt": "2026-11-30T15:12:01.731Z",
   "cards": [
     {
       "id": 384,
@@ -4768,6 +4768,24 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162416.jpg",
       "addedAt": "2026-11-30 15:07:26",
       "changedAt": "2026-11-30 15:07:26"
+    },
+    {
+      "id": 906,
+      "name": "Drownveil Omen - Bells of the Sunken Shrine",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Trap Card",
+      "spellTrapType": "Continuous",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "You can only use each of the following effects of \"Drownveil Omen - Bells of the Sunken Shrine\" once per turn.\n● During the Main Phase, if you control \"The Face of the Abyss\" or a \"Drownveil\" Ritual Monster: Banish 1 face-up Effect Monster your opponent controls face-down. This effect can only be activated as a chain link 3 or higher. \n● You can banish this card from your GY, then target 1 \"Drownveil\" Ritual Monster in your GY or banishment; Special Summon it.",
+      "clauses": 3,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162425,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162425.jpg",
+      "addedAt": "2026-11-30 15:11:58",
+      "changedAt": "2026-11-30 15:11:58"
     },
     {
       "id": 905,
