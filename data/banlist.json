@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:12:31.867Z",
+  "updatedAt": "2026-11-30T15:15:51.256Z",
   "cards": [
     {
       "id": 384,
@@ -4508,6 +4508,28 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/5900000/5991645.jpg",
       "addedAt": "2026-08-13 00:45:36",
       "changedAt": "2026-09-29 18:28:10"
+    },
+    {
+      "id": 908,
+      "name": "Dominustia Jade Leonora",
+      "status": "semi-limeade",
+      "source": "custom",
+      "cardType": "Effect Monster",
+      "monsterType": "Spellcaster",
+      "abilities": [
+        "Tuner"
+      ],
+      "attribute": "EARTH",
+      "levelRankLink": "Level 4",
+      "atk": "0",
+      "def": "2000",
+      "text": "You can only use each effect of “Dominustia Jade Leonora” once per turn. During your opponent’s turn (Quick Effect): You can reveal this card in your hand; add 1 “Dominus Break” from your Deck to your hand, then discard 1 card. During your Main Phase: You can Set 1 “Dominus Break” from your Deck or GY, also it can be activated this turn. Set cards in your Spell & Trap Zone cannot be banished by your opponent’s card effects.",
+      "clauses": 3,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162427,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162427.jpg",
+      "addedAt": "2026-11-30 15:15:26",
+      "changedAt": "2026-11-30 15:15:26"
     },
     {
       "id": 588,
@@ -34429,7 +34451,7 @@
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
-        "balance": 29,
+        "balance": 20,
         "lifetimePoints": 576,
         "matchWins": 11,
         "matchLosses": 17,
@@ -34438,7 +34460,7 @@
         "gamesDrawn": 0,
         "archetypeId": 50,
         "archetypeName": "Legendary Swordsman",
-        "slacs": 10.903
+        "slacs": 10.943
       }
     ],
     "recentMatches": [
