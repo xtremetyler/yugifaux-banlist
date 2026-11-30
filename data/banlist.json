@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:09:43.842Z",
+  "updatedAt": "2026-11-30T15:10:02.836Z",
   "cards": [
     {
       "id": 384,
@@ -4768,6 +4768,24 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162416.jpg",
       "addedAt": "2026-11-30 15:07:26",
       "changedAt": "2026-11-30 15:07:26"
+    },
+    {
+      "id": 902,
+      "name": "Drownveil Rite - Calling of the Black Tide",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Spell Card",
+      "spellTrapType": "Continuous",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "While you control this face-up card, you cannot Special Summon monsters except WATER monsters. You can only use the following effects of “Drownveil Rite - Calling of the Black Tide” a combined total of twice per turn.\n● Add 1 \"Drownveil\" Ritual Monster from your Deck to your hand.\n● Tribute 1 \"The Face of the Abyss\" from your hand, field, or Deck; Special Summon 1 \"Drownveil\" Ritual Monster from your hand, ignoring Summoning conditions.\n● While this card is in your GY: You can banish it, then target 1 \"The Face of the Abyss\" in your GY or Banishment; add it to your hand.",
+      "clauses": 3,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162420,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162420.jpg",
+      "addedAt": "2026-11-30 15:10:00",
+      "changedAt": "2026-11-30 15:10:00"
     },
     {
       "id": 901,
