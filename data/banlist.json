@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:09:18.044Z",
+  "updatedAt": "2026-11-30T15:09:43.842Z",
   "cards": [
     {
       "id": 384,
@@ -4768,6 +4768,25 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162416.jpg",
       "addedAt": "2026-11-30 15:07:26",
       "changedAt": "2026-11-30 15:07:26"
+    },
+    {
+      "id": 901,
+      "name": "Drownveil Umibozu",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Ritual Monster",
+      "monsterType": "Fiend",
+      "attribute": "WATER",
+      "levelRankLink": "Level 10",
+      "atk": "3500",
+      "def": "3000",
+      "text": "You can Ritual Summon this card with a “Drownveil” card. Your opponent cannot target “The Face of the Abyss” or Continuous Spells/Traps you control with card effects. You can only use each of the following effects of “Drownveil Umibozu” once per turn. When your opponent activates a monster effect (Quick Effect): You can Tribute 1 “The Face of the Abyss” or 1 “Drownveil” Ritual Monster from your hand or field; the activated effect becomes “Each player Tributes 1 monster from their hand or field”. If another “Drownveil” Ritual Monster(s) is Tributed or banished while you control this card (except during the Damage Step): You can target 1 “The Face of the Abyss” in your GY or banishment; Special Summon it.",
+      "clauses": 3,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162419,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162419.jpg",
+      "addedAt": "2026-11-30 15:09:41",
+      "changedAt": "2026-11-30 15:09:41"
     },
     {
       "id": 616,
