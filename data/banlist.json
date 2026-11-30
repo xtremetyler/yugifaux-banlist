@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:10:02.836Z",
+  "updatedAt": "2026-11-30T15:10:25.065Z",
   "cards": [
     {
       "id": 384,
@@ -4786,6 +4786,24 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162420.jpg",
       "addedAt": "2026-11-30 15:10:00",
       "changedAt": "2026-11-30 15:10:00"
+    },
+    {
+      "id": 903,
+      "name": "Drownveil Rite - Return to the Shore",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Spell Card",
+      "spellTrapType": "Continuous",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "During your Main Phase: You can activate 1 of the following effects, but you can only use each of these effects of \"Drownveil Rite - Return to the Shore\" once per turn.\n● Target 1 \"The Face of the Abyss\" in your GY or Banishment; Special Summon it.\n● Tribute 1 \"The Face of the Abyss\" from your hand or field; Special Summon 1 \"Drownveil\" Ritual Monster from your GY or Banishment, ignoring Summoning conditions.\n● While this card is in your GY: You can banish it, then target 1 \"Drownveil\" Continuous Trap in your GY; place that target face-up on your field.",
+      "clauses": 3,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162421,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162421.jpg",
+      "addedAt": "2026-11-30 15:10:22",
+      "changedAt": "2026-11-30 15:10:22"
     },
     {
       "id": 901,
