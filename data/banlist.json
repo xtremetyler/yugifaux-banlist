@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:22:56.187Z",
+  "updatedAt": "2026-11-30T15:23:26.595Z",
   "cards": [
     {
       "id": 384,
@@ -14171,6 +14171,29 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/5900000/5995181.jpg",
       "addedAt": "2026-08-15 01:23:13",
       "changedAt": "2026-08-24 03:54:47"
+    },
+    {
+      "id": 910,
+      "name": "Silhouhatte Rabbit",
+      "status": "limeade",
+      "source": "official",
+      "cardType": "Link Monster",
+      "monsterType": "Illusion",
+      "attribute": "LIGHT",
+      "levelRankLink": "Link 2",
+      "atk": "1500",
+      "linkMarkers": [
+        "Bottom-Left",
+        "Bottom-Right"
+      ],
+      "text": "2 Effect Monsters\r\nIf this card battles a monster, neither can be destroyed by that battle. You can only use each of the following effects of \"Silhouhatte Rabbit\" once per turn. If this card is Link Summoned: You can Set 1 Continuous Trap from your Deck with an effect that Special Summons itself as a monster, also this card cannot be used as Link Material this turn. If a card in the Spell & Trap Zone is Special Summoned to the Monster Zone (except during the Damage Step): You can target 1 Spell/Trap your opponent controls; destroy it.",
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "passcode": "01528054",
+      "duelingbookId": 15489,
+      "imageUrl": "https://images.ygoprodeck.com/images/cards/1528054.jpg",
+      "officialUrl": "https://ygoprodeck.com/card/silhouhatte-rabbit-14471",
+      "addedAt": "2026-11-30 15:23:13",
+      "changedAt": "2026-11-30 15:23:13"
     },
     {
       "id": 326,
@@ -34470,7 +34493,7 @@
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
-        "balance": 11,
+        "balance": 4,
         "lifetimePoints": 576,
         "matchWins": 11,
         "matchLosses": 17,
@@ -34479,7 +34502,7 @@
         "gamesDrawn": 0,
         "archetypeId": 50,
         "archetypeName": "Legendary Swordsman",
-        "slacs": 10.983
+        "slacs": 11.023
       }
     ],
     "recentMatches": [
