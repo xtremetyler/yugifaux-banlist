@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T15:15:51.256Z",
+  "updatedAt": "2026-11-30T15:18:21.333Z",
   "cards": [
     {
       "id": 384,
@@ -13133,6 +13133,25 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/5900000/5995193.jpg",
       "addedAt": "2026-08-15 01:23:13",
       "changedAt": "2026-08-24 03:47:01"
+    },
+    {
+      "id": 909,
+      "name": "Rat King of the Gnawble Knights",
+      "status": "semi-limeade",
+      "source": "custom",
+      "cardType": "XYZ Monster",
+      "monsterType": "Beast",
+      "attribute": "EARTH",
+      "levelRankLink": "Rank 2",
+      "atk": "600",
+      "def": "600",
+      "text": "2+ Level 2 monsters\nIf a card would be shuffled into the Deck by a card effect, you can attach it to this card as material instead. Gains 200 ATK and DEF for each material attached to it. When your opponent activates a card or effect that would add a card to their hand: You can detach 2 materials from this card (Quick Effect); that effect becomes each player shuffles 1 card from their hand or field into the deck. If this card would be destroyed by battle or card effect, you can detach 1 material from this card instead.",
+      "clauses": 4,
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "duelingbookId": 6162429,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6162429.jpg",
+      "addedAt": "2026-11-30 15:18:13",
+      "changedAt": "2026-11-30 15:18:13"
     },
     {
       "id": 782,
@@ -34451,7 +34470,7 @@
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
-        "balance": 20,
+        "balance": 11,
         "lifetimePoints": 576,
         "matchWins": 11,
         "matchLosses": 17,
@@ -34460,7 +34479,7 @@
         "gamesDrawn": 0,
         "archetypeId": 50,
         "archetypeName": "Legendary Swordsman",
-        "slacs": 10.943
+        "slacs": 10.983
       }
     ],
     "recentMatches": [
