@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-08T21:37:34.130Z",
+  "updatedAt": "2026-12-08T23:49:04.282Z",
   "cards": [
     {
       "id": 384,
@@ -34002,8 +34002,8 @@
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
-      "addedClauses": 4,
-      "totalClauses": 49,
+      "addedClauses": 5,
+      "totalClauses": 50,
       "retirementsSeen": 0,
       "retirementThreshold": 3,
       "retirementRequired": false,
@@ -34189,11 +34189,11 @@
           "levelRankLink": "Level 0",
           "atk": "0",
           "def": "0",
-          "text": "If a DARK or Beast Monster(s)'s battle position is changed to Attack Position: Excavate the top card of your Deck and add up to 1 excavated \"Graypelt\" card to your hand, then shuffle the rest into your Deck. Once per turn: You can activate 1 of these effects.\n● Change the battle position of 1 Defense Position Monster you control to Attack Position.\n● Change the battle position of 1 face-up Flip Monster you control to face-down Defense Position.",
+          "text": "If a DARK or Beast Monster(s)'s battle position is changed to Attack Position: Excavate the top card of your Deck and add up to 1 excavated \"Graypelt\" card to your hand, then shuffle the rest into your Deck. Once per turn: You can activate 1 of these effects.\n● Change 1 Defense Position Monster you control to Attack Position.\n● Change 1 face-up Flip Monster you control to face-down Defense Position.\nIf your opponent controls a face-down card, while this card is in your GY: You can banish it; Add 1 “Graypelt” card from your GY to your hand, then you can Set 1 Spell/Trap from your hand, and if you do, you can activate that card during the same turn it was Set. You can only use this effect of \"Graypelt Rain\" once per turn.",
           "duelingbookId": 6106549,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6106549.jpg",
           "addedAt": "2026-11-03 04:57:36",
-          "changedAt": "2026-11-12 19:00:52"
+          "changedAt": "2026-12-08 23:48:54"
         },
         {
           "id": 602,
