@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-08T21:10:34.104Z",
+  "updatedAt": "2026-12-08T21:37:34.130Z",
   "cards": [
     {
       "id": 384,
@@ -15206,7 +15206,7 @@
       "duelingbookId": 6120144,
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120144.jpg",
       "addedAt": "2026-11-01 08:01:08",
-      "changedAt": "2026-11-24 03:25:23"
+      "changedAt": "2026-12-08 21:37:25"
     },
     {
       "id": 270,
@@ -33775,8 +33775,8 @@
       "mainTypes": 2,
       "extraCount": 1,
       "baseClauses": 45,
-      "addedClauses": 16,
-      "totalClauses": 61,
+      "addedClauses": 18,
+      "totalClauses": 63,
       "retirementsSeen": 0,
       "retirementThreshold": 3,
       "retirementRequired": false,
@@ -33985,7 +33985,7 @@
           "duelingbookId": 6120144,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120144.jpg",
           "addedAt": "2026-10-30 18:14:18",
-          "changedAt": "2026-11-24 03:25:23"
+          "changedAt": "2026-12-08 21:37:25"
         }
       ]
     },
