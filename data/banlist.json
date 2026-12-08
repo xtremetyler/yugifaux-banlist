@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-08T21:09:04.583Z",
+  "updatedAt": "2026-12-08T21:10:34.104Z",
   "cards": [
     {
       "id": 384,
@@ -34476,9 +34476,47 @@
   "dashboard": {
     "seasonName": "Season 2",
     "seasonStart": "2026-09-21",
-    "confirmedMatchCount": 59,
-    "standings": [],
+    "confirmedMatchCount": 60,
+    "standings": [
+      {
+        "name": "Grizz A.K.A. Sherpapa",
+        "balance": 32,
+        "lifetimePoints": 686,
+        "matchWins": 23,
+        "matchLosses": 22,
+        "gamesWon": 56,
+        "gamesLost": 53,
+        "gamesDrawn": 0,
+        "archetypeId": 51,
+        "archetypeName": "Graypelt",
+        "slacs": 15.301
+      },
+      {
+        "name": "Ewok A.K.A. Larte Nugs",
+        "balance": 8,
+        "lifetimePoints": 580,
+        "matchWins": 12,
+        "matchLosses": 17,
+        "gamesWon": 32,
+        "gamesLost": 38,
+        "gamesDrawn": 0,
+        "archetypeId": 50,
+        "archetypeName": "Legendary Swordsman",
+        "slacs": 11.721
+      }
+    ],
     "recentMatches": [
+      {
+        "id": 124,
+        "confirmedAt": "2026-12-08 21:10:11",
+        "replayUrl": null,
+        "reporter": "Ewok A.K.A. Larte Nugs",
+        "opponent": "Grizz A.K.A. Sherpapa",
+        "reporterGames": 2,
+        "opponentGames": 1,
+        "reporterArchetype": "Legendary Swordsman",
+        "opponentArchetype": "Graypelt"
+      },
       {
         "id": 123,
         "confirmedAt": "2026-11-24 03:18:52",
@@ -34555,20 +34593,20 @@
         "opponentGames": 1,
         "reporterArchetype": "NetWRM",
         "opponentArchetype": "Watchful Sun"
-      },
-      {
-        "id": 116,
-        "confirmedAt": "2026-11-03 02:48:03",
-        "replayUrl": "https://www.duelingbook.com/replay?id=1388844-86822626",
-        "reporter": "Brielieve In Cheesus",
-        "opponent": "forgoudaboutit",
-        "reporterGames": 2,
-        "opponentGames": 0,
-        "reporterArchetype": "NetWRM",
-        "opponentArchetype": "Whenfare"
       }
     ],
     "matchHistory": [
+      {
+        "id": 124,
+        "confirmedAt": "2026-12-08 21:10:11",
+        "replayUrl": null,
+        "reporter": "Ewok A.K.A. Larte Nugs",
+        "opponent": "Grizz A.K.A. Sherpapa",
+        "reporterGames": 2,
+        "opponentGames": 1,
+        "reporterArchetype": "Legendary Swordsman",
+        "opponentArchetype": "Graypelt"
+      },
       {
         "id": 123,
         "confirmedAt": "2026-11-24 03:18:52",
