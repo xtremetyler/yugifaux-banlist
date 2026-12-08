@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-08T20:51:54.415Z",
+  "updatedAt": "2026-12-08T20:52:23.524Z",
   "cards": [
     {
       "id": 384,
@@ -34477,34 +34477,7 @@
     "seasonName": "Season 2",
     "seasonStart": "2026-09-21",
     "confirmedMatchCount": 59,
-    "standings": [
-      {
-        "name": "Grizz A.K.A. Sherpapa",
-        "balance": 30,
-        "lifetimePoints": 684,
-        "matchWins": 23,
-        "matchLosses": 21,
-        "gamesWon": 55,
-        "gamesLost": 51,
-        "gamesDrawn": 0,
-        "archetypeId": 51,
-        "archetypeName": "Graypelt",
-        "slacs": 15.152
-      },
-      {
-        "name": "Ewok A.K.A. Larte Nugs",
-        "balance": 4,
-        "lifetimePoints": 576,
-        "matchWins": 11,
-        "matchLosses": 17,
-        "gamesWon": 30,
-        "gamesLost": 37,
-        "gamesDrawn": 0,
-        "archetypeId": 50,
-        "archetypeName": "Legendary Swordsman",
-        "slacs": 11.023
-      }
-    ],
+    "standings": [],
     "recentMatches": [
       {
         "id": 123,
