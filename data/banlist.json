@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:45:08.781Z",
+  "updatedAt": "2026-12-09T21:46:17.289Z",
   "cards": [
     {
       "id": 384,
@@ -5744,6 +5744,25 @@
       "officialUrl": "https://ygoprodeck.com/card/firestorms-over-atlantis-14626",
       "addedAt": "2026-08-24 16:45:15",
       "changedAt": "2026-08-26 18:18:43"
+    },
+    {
+      "id": 918,
+      "name": "Floodtide Animus - Unde Diluvia",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "XYZ Monster",
+      "monsterType": "Wyrm",
+      "attribute": "WATER",
+      "levelRankLink": "Rank 5",
+      "atk": "3250",
+      "def": "2750",
+      "text": "5 Level 5 WATER Monsters\nYou can also Special Summon this card (from your Extra Deck) by using 1 \"Face of the Abyss\" from your hand or field and up to 2 Level 9 or higher WATER Effect Monsters from your Deck as Material. You can only Special Summon \"Floodtide Animus - Unde Diluvia\" this way once per turn. If a card detached from an Xyz Monster would be sent to the GY, return it to its owner's hand instead. Once per turn, if this card would be sent to the GY, detach 1 Material from it instead. Once per Chain (Quick Effect): You can detach 1 Material from this card, except \"Face of the Abyss\"; skip the rest of this Chain. You can only activate this effect as Chain Link 4 or higher. During the End Phase: You can return 1 Normal Summoned Monster on the field to the hand.",
+      "clauses": 5,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174092,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174092.jpg",
+      "addedAt": "2026-12-09 21:46:13",
+      "changedAt": "2026-12-09 21:46:13"
     },
     {
       "id": 252,
