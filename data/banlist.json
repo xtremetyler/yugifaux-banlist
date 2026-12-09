@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:41:45.344Z",
+  "updatedAt": "2026-12-09T21:42:32.727Z",
   "cards": [
     {
       "id": 384,
@@ -5335,6 +5335,24 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/5900000/5940516.jpg",
       "addedAt": "2026-07-31 03:49:24",
       "changedAt": "2026-07-31 03:49:24"
+    },
+    {
+      "id": 913,
+      "name": "Ever-Rising Tide",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Spell Card",
+      "spellTrapType": "Normal",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "Add 2 Level 9 or higher WATER Effect Monsters from your Deck to your hand with the same type but different names, then discard 1 card. You can only activate 1 \"Ever-Rising Tide\" per turn.",
+      "clauses": 1,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174082,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174082.jpg",
+      "addedAt": "2026-12-09 21:42:31",
+      "changedAt": "2026-12-09 21:42:31"
     },
     {
       "id": 639,
