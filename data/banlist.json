@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:46:17.289Z",
+  "updatedAt": "2026-12-09T21:47:29.103Z",
   "cards": [
     {
       "id": 384,
@@ -4411,6 +4411,25 @@
       "officialUrl": "https://ygoprodeck.com/card/dictator-of-d-12786",
       "addedAt": "2026-09-25 19:56:33",
       "changedAt": "2026-09-25 19:56:33"
+    },
+    {
+      "id": 919,
+      "name": "Diluvian Caretaker",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Effect Monster",
+      "monsterType": "Fairy",
+      "attribute": "WATER",
+      "levelRankLink": "Level 5",
+      "atk": "1250",
+      "def": "2600",
+      "text": "During your Main Phase, while this card is in your hand: You can reveal it; add 1 \"The Face of the Abyss\" or 1 Level 9 or higher WATER Effect Monster from your Deck to your hand, and if you do, discard 1 card. If this card is sent from your hand to the GY, except by its own effect: You can add 1 WATER Effect Monster from your GY to your hand. You can only use each effect of \"Diluvian Caretaker\" once per turn.",
+      "clauses": 3,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174094,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174094.jpg",
+      "addedAt": "2026-12-09 21:47:27",
+      "changedAt": "2026-12-09 21:47:27"
     },
     {
       "id": 917,
