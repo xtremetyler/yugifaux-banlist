@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:16:40.447Z",
+  "updatedAt": "2026-12-09T21:17:10.642Z",
   "cards": [
     {
       "id": 384,
@@ -15229,7 +15229,7 @@
       "duelingbookId": 6120144,
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120144.jpg",
       "addedAt": "2026-11-01 08:01:08",
-      "changedAt": "2026-12-09 21:11:40"
+      "changedAt": "2026-12-09 21:16:43"
     },
     {
       "id": 270,
@@ -19141,7 +19141,7 @@
           "duelingbookId": 6120144,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120144.jpg",
           "addedAt": "2026-11-01 08:01:08",
-          "changedAt": "2026-12-09 21:11:40"
+          "changedAt": "2026-12-09 21:16:43"
         }
       ]
     },
