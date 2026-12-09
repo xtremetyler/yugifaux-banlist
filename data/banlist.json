@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-08T23:52:04.311Z",
+  "updatedAt": "2026-12-09T15:12:38.708Z",
   "cards": [
     {
       "id": 384,
@@ -13951,6 +13951,29 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6006953.jpg",
       "addedAt": "2026-08-22 00:34:48",
       "changedAt": "2026-10-29 17:07:18"
+    },
+    {
+      "id": 911,
+      "name": "Scion Naara, of Farewells",
+      "status": "semi-limeade",
+      "source": "custom",
+      "cardType": "Effect Monster",
+      "monsterType": "Fairy",
+      "abilities": [
+        "Spirit",
+        "Flip"
+      ],
+      "attribute": "DARK",
+      "levelRankLink": "Level 4",
+      "atk": "0",
+      "def": "2000",
+      "text": "FLIP: Return this card you control to your hand; your opponent banishes 2 cards from their Extra Deck.\nWhen your opponent Special Summons 1 Monster by its own effect from their hand or GY, while this card is in your hand (Quick Effect): You can discard this card; negate that Summon, and if you do, destroy it, then you can Special Summon 1 other Flip Monster from your hand or GY in face-down Defense Position. You can only activate this effect of \"Scion Naara, of Farewells\" once per turn.",
+      "clauses": 4,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6173592,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6173592.jpg",
+      "addedAt": "2026-12-09 15:12:10",
+      "changedAt": "2026-12-09 15:12:10"
     },
     {
       "id": 359,
@@ -34480,7 +34503,7 @@
     "standings": [
       {
         "name": "Grizz A.K.A. Sherpapa",
-        "balance": 32,
+        "balance": 23,
         "lifetimePoints": 686,
         "matchWins": 23,
         "matchLosses": 22,
@@ -34489,7 +34512,7 @@
         "gamesDrawn": 0,
         "archetypeId": 51,
         "archetypeName": "Graypelt",
-        "slacs": 15.301
+        "slacs": 15.348
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
