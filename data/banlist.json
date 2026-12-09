@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:17:10.642Z",
+  "updatedAt": "2026-12-09T21:41:45.344Z",
   "cards": [
     {
       "id": 384,
@@ -16200,6 +16200,24 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6122462.jpg",
       "addedAt": "2026-11-03 02:51:42",
       "changedAt": "2026-11-05 19:50:57"
+    },
+    {
+      "id": 912,
+      "name": "The Marching Flood",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Spell Card",
+      "spellTrapType": "Continuous",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "(This card is always treated as a \"Diluvia\" card.)\nWhile you control a \"The Face of the Abyss\", this face-up card you control is unaffected by cards and effects that target it. During your End Phase: You can add 1 Level 9 or higher WATER Effect Monster from your Deck or GY to your hand, and if you do, discard 1 card.",
+      "clauses": 2,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174080,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174080.jpg",
+      "addedAt": "2026-12-09 21:41:43",
+      "changedAt": "2026-12-09 21:41:43"
     },
     {
       "id": 211,
