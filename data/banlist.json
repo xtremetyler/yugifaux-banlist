@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:43:57.664Z",
+  "updatedAt": "2026-12-09T21:44:28.229Z",
   "cards": [
     {
       "id": 384,
@@ -10155,6 +10155,24 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6029736.jpg",
       "addedAt": "2026-09-04 16:46:47",
       "changedAt": "2026-09-05 06:22:58"
+    },
+    {
+      "id": 916,
+      "name": "Mammoth in the Diluvian Murk",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Trap Card",
+      "spellTrapType": "Continuous",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "The battle positions of WATER Monsters you control cannot be changed by your opponent's card effects. Once, during each of your Battle Phases: You can attack your opponent directly with a Normal Summoned Monster you control. If this card is banished or discarded: Draw 1 card. You can only use this effect of \"Mammoth in the Diluvian Murk\" once per turn.",
+      "clauses": 4,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174087,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174087.jpg",
+      "addedAt": "2026-12-09 21:44:26",
+      "changedAt": "2026-12-09 21:44:26"
     },
     {
       "id": 3,
