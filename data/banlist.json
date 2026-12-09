@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:16:10.526Z",
+  "updatedAt": "2026-12-09T21:16:40.447Z",
   "cards": [
     {
       "id": 384,
@@ -9448,7 +9448,7 @@
       "duelingbookId": 6120141,
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120141.jpg",
       "addedAt": "2026-11-01 08:01:08",
-      "changedAt": "2026-11-24 03:20:56"
+      "changedAt": "2026-12-09 21:16:24"
     },
     {
       "id": 852,
@@ -9468,7 +9468,7 @@
       "duelingbookId": 6120139,
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120139.jpg",
       "addedAt": "2026-11-01 08:01:08",
-      "changedAt": "2026-11-24 03:13:23"
+      "changedAt": "2026-12-09 21:16:13"
     },
     {
       "id": 851,
@@ -9508,7 +9508,7 @@
       "duelingbookId": 6120142,
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120142.jpg",
       "addedAt": "2026-11-01 08:01:08",
-      "changedAt": "2026-11-24 03:21:20"
+      "changedAt": "2026-12-09 21:16:31"
     },
     {
       "id": 853,
@@ -9528,7 +9528,7 @@
       "duelingbookId": 6120140,
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120140.jpg",
       "addedAt": "2026-11-01 08:01:08",
-      "changedAt": "2026-11-24 03:12:58"
+      "changedAt": "2026-12-09 21:16:19"
     },
     {
       "id": 856,
@@ -9548,7 +9548,7 @@
       "duelingbookId": 6120143,
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120143.jpg",
       "addedAt": "2026-11-01 08:01:08",
-      "changedAt": "2026-11-24 03:12:31"
+      "changedAt": "2026-12-09 21:16:37"
     },
     {
       "id": 849,
@@ -18893,7 +18893,7 @@
           "duelingbookId": 6120141,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120141.jpg",
           "addedAt": "2026-11-01 08:01:08",
-          "changedAt": "2026-11-24 03:20:56"
+          "changedAt": "2026-12-09 21:16:24"
         },
         {
           "id": 852,
@@ -18913,7 +18913,7 @@
           "duelingbookId": 6120139,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120139.jpg",
           "addedAt": "2026-11-01 08:01:08",
-          "changedAt": "2026-11-24 03:13:23"
+          "changedAt": "2026-12-09 21:16:13"
         },
         {
           "id": 851,
@@ -18953,7 +18953,7 @@
           "duelingbookId": 6120142,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120142.jpg",
           "addedAt": "2026-11-01 08:01:08",
-          "changedAt": "2026-11-24 03:21:20"
+          "changedAt": "2026-12-09 21:16:31"
         },
         {
           "id": 853,
@@ -18973,7 +18973,7 @@
           "duelingbookId": 6120140,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120140.jpg",
           "addedAt": "2026-11-01 08:01:08",
-          "changedAt": "2026-11-24 03:12:58"
+          "changedAt": "2026-12-09 21:16:19"
         },
         {
           "id": 856,
@@ -18993,7 +18993,7 @@
           "duelingbookId": 6120143,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6120143.jpg",
           "addedAt": "2026-11-01 08:01:08",
-          "changedAt": "2026-11-24 03:12:31"
+          "changedAt": "2026-12-09 21:16:37"
         },
         {
           "id": 849,
