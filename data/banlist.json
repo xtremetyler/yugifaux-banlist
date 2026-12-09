@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:48:21.094Z",
+  "updatedAt": "2026-12-09T21:48:47.830Z",
   "cards": [
     {
       "id": 384,
@@ -8421,6 +8421,25 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174097.jpg",
       "addedAt": "2026-12-09 21:48:19",
       "changedAt": "2026-12-09 21:48:19"
+    },
+    {
+      "id": 921,
+      "name": "Id Ex Diluvia - Niahil",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Effect Monster",
+      "monsterType": "Wyrm",
+      "attribute": "WATER",
+      "levelRankLink": "Level 10",
+      "atk": "2600",
+      "def": "2700",
+      "text": "Can also be Normal and/or Tribute Summoned from your GY (but not Set). You can Tribute Summon this card by Tributing 1 WATER Effect Monster from your hand or field, except \"Id Ex Diluvia - Niahil\". If this card is Tribute Summoned or Tributed to Tribute Summon a Monster: Target 1 face-up Monster on the field; you can send 1 card from your hand to the GY to send that target to the GY. You can only use this effect of \"Id Ex Diluvia - Niahil\" once per turn. Your opponent cannot target this Normal Summoned card you control with Spell/Trap cards or effects.",
+      "clauses": 5,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174101,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174101.jpg",
+      "addedAt": "2026-12-09 21:48:43",
+      "changedAt": "2026-12-09 21:48:43"
     },
     {
       "id": 89,
