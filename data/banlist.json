@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:48:47.830Z",
+  "updatedAt": "2026-12-09T21:49:12.691Z",
   "cards": [
     {
       "id": 384,
@@ -8402,6 +8402,25 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6083002.jpg",
       "addedAt": "2026-10-06 18:11:20",
       "changedAt": "2026-10-07 19:18:12"
+    },
+    {
+      "id": 922,
+      "name": "Id Ex Diluvia - Jehenica",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Effect Monster",
+      "monsterType": "Wyrm",
+      "attribute": "WATER",
+      "levelRankLink": "Level 11",
+      "atk": "2600",
+      "def": "2900",
+      "text": "Can also be Normal Summoned from your GY. You can Tribute Summon this card by Tributing 1 WATER Effect Monster from your hand or field, except \"Id Ex Diluvia - Jehenica\". This Normal Summoned card you control is unaffected by the activated effects of Special Summoned Monsters your opponent controls. During your Main Phase, except during the turn this card was sent from your field to the GY: You can banish this card; immediately after this effect resolves, Normal Summon 1 WATER Monster, in addition to your normal Normal Summon/Set. You can only use this effect of \"Id Ex Diluvia - Jehenica\" once per turn.",
+      "clauses": 5,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174103,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174103.jpg",
+      "addedAt": "2026-12-09 21:49:11",
+      "changedAt": "2026-12-09 21:49:11"
     },
     {
       "id": 920,
