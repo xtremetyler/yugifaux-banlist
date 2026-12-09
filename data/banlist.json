@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:47:29.103Z",
+  "updatedAt": "2026-12-09T21:48:21.094Z",
   "cards": [
     {
       "id": 384,
@@ -8402,6 +8402,25 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6083002.jpg",
       "addedAt": "2026-10-06 18:11:20",
       "changedAt": "2026-10-07 19:18:12"
+    },
+    {
+      "id": 920,
+      "name": "Id Ex Diluvia - Krogaarn",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Effect Monster",
+      "monsterType": "Wyrm",
+      "attribute": "WATER",
+      "levelRankLink": "Level 9",
+      "atk": "2600",
+      "def": "2500",
+      "text": "Can also be Normal and/or Tribute Summoned from your GY (but not Set). You can Tribute Summon this card by Tributing 1 WATER Effect Monster from your hand or field, except \"Id Ex Diluvia - \"Krogaarn\". While you control this Normal Summoned card, your opponent can only activate a card or effect that includes adding a card(s) from their Deck to their hand, except by drawing, once per turn. If this card is sent from your hand or Deck to the GY by a card effect: You can target 1 Level 8 or lower Monster your opponent controls; immediately after this effect resolves, Tribute Summon this card by Tributing that target. You can only use this effect of \"Id Ex Diluvia - Krogaarn\" once per turn.",
+      "clauses": 5,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174097,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174097.jpg",
+      "addedAt": "2026-12-09 21:48:19",
+      "changedAt": "2026-12-09 21:48:19"
     },
     {
       "id": 89,
