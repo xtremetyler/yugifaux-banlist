@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:42:32.727Z",
+  "updatedAt": "2026-12-09T21:42:58.361Z",
   "cards": [
     {
       "id": 384,
@@ -4490,6 +4490,24 @@
       "officialUrl": "https://ygoprodeck.com/card/divine-arsenal-aa-zeus-sky-thunder-11379",
       "addedAt": "2026-07-29 05:07:52",
       "changedAt": "2026-07-29 05:07:52"
+    },
+    {
+      "id": 914,
+      "name": "Domain of Diluvian Denizens",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Spell Card",
+      "spellTrapType": "Continuous",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "While you control a \"The Face of the Abyss\", this face-up card you control is unaffected by cards and effects that target it. During your Main Phase, you can Normal Summon 1 Level 9 or higher Monster, in addition to your normal Normal Summon/Set (you can only gain the benefit of this effect once pr turn).",
+      "clauses": 2,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174083,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174083.jpg",
+      "addedAt": "2026-12-09 21:42:56",
+      "changedAt": "2026-12-09 21:42:56"
     },
     {
       "id": 198,
