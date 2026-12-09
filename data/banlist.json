@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T21:44:28.229Z",
+  "updatedAt": "2026-12-09T21:45:08.781Z",
   "cards": [
     {
       "id": 384,
@@ -4411,6 +4411,24 @@
       "officialUrl": "https://ygoprodeck.com/card/dictator-of-d-12786",
       "addedAt": "2026-09-25 19:56:33",
       "changedAt": "2026-09-25 19:56:33"
+    },
+    {
+      "id": 917,
+      "name": "Diluvian Deadrift",
+      "status": "unlimeade",
+      "source": "custom",
+      "cardType": "Trap Card",
+      "spellTrapType": "Continuous",
+      "levelRankLink": "Level 0",
+      "atk": "0",
+      "def": "0",
+      "text": "During your Main Phase, while this card is in your Banishment and \"The Face of the Abyss\" is in your field or GY: You can Set this card. You can only Set \"Diluvian Deadrift\" this way once per turn. Neither player can Special Summon during their turn, unless they have already Normal Summoned a Monster(s) during that turn. If you are conducting a Tribute Summon, while this card is in your GY: You can use this card in your GY as 1 Tribute by banishing it. You can only banish \"Diluvian Deadrift\" this way once per turn.",
+      "clauses": 4,
+      "contributor": "Grizz A.K.A. Sherpapa",
+      "duelingbookId": 6174088,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6174088.jpg",
+      "addedAt": "2026-12-09 21:45:06",
+      "changedAt": "2026-12-09 21:45:06"
     },
     {
       "id": 368,
