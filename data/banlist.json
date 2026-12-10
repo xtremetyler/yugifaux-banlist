@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T04:44:12.905Z",
+  "updatedAt": "2026-12-10T06:44:43.452Z",
   "cards": [
     {
       "id": 384,
@@ -33601,8 +33601,8 @@
       "mainTypes": 2,
       "extraCount": 1,
       "baseClauses": 45,
-      "addedClauses": 14,
-      "totalClauses": 59,
+      "addedClauses": 18,
+      "totalClauses": 63,
       "retirementsSeen": 0,
       "retirementThreshold": 3,
       "retirementRequired": true,
@@ -33771,11 +33771,11 @@
           "levelRankLink": "Level 0",
           "atk": "0",
           "def": "0",
-          "text": "Target up to 2 \"Package\" Spells in your GY (min. 1); Set them to your opponent's field. During your Main Phase, while this card is in your GY: You can banish it; Special Summon 1 \"Parcel-Tongue Post Courier\" or 1 monster that mentions \"Parcel-Tongue Post Package\" from your GY. You can only use 1 \"Parcel-Tongue Post - Return to Sender\" effect per turn, and only once per turn.",
+          "text": "Target up to 2 \"Package\" Spells and/or face-down Spell/Traps in your GY and/or your opponent's field; apply 1 of the following effects, based on the zone that target is in.\n● Your GY: Set it to your opponent's field.\n● Face-down on your opponent's field: Your opponent reveals them, then, immediately after this Chain ends, if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it. \nDuring your Main Phase, while this card is in your GY: You can banish it; Special Summon 1 \"Parcel-Tongue Post Courier\" or 1 monster that mentions \"Parcel-Tongue Post Package\" from your GY. You can only use 1 \"Parcel-Tongue Post - Return to Sender\" effect per turn, and only once per turn.",
           "duelingbookId": 6085258,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6085258.jpg",
           "addedAt": "2026-10-12 15:25:50",
-          "changedAt": "2026-10-30 19:31:19"
+          "changedAt": "2026-12-10 06:44:28"
         },
         {
           "id": 505,
