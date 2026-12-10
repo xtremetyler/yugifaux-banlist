@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T16:39:16.289Z",
+  "updatedAt": "2026-12-10T16:40:16.410Z",
   "cards": [
     {
       "id": 384,
@@ -35486,8 +35486,8 @@
       },
       {
         "name": "Brielieve In Cheesus",
-        "balance": 52,
-        "lifetimePoints": 234,
+        "balance": 60,
+        "lifetimePoints": 242,
         "matchWins": 12,
         "matchLosses": 5,
         "gamesWon": 25,
@@ -36719,6 +36719,16 @@
         "player": "forgoudaboutit",
         "achievementId": "equal-opportunity-duelist",
         "earnedAt": "2026-11-12 01:37:06"
+      },
+      {
+        "player": "Brielieve In Cheesus",
+        "achievementId": "leaving-a-legacy",
+        "earnedAt": "2026-12-10 16:36:01"
+      },
+      {
+        "player": "Brielieve In Cheesus",
+        "achievementId": "ascension",
+        "earnedAt": "2026-12-10 16:36:01"
       }
     ],
     "lifetimeCatalog": [
