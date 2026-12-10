@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T15:30:46.321Z",
+  "updatedAt": "2026-12-10T15:31:16.056Z",
   "cards": [
     {
       "id": 384,
@@ -12462,8 +12462,8 @@
       "archetype": "Parcel-Tongue Post",
       "archetypeId": 44,
       "contributor": "The Original Rough Cheddar",
-      "duelingbookId": 6092327,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6092327.jpg",
+      "duelingbookId": 6175336,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175336.jpg",
       "addedAt": "2026-12-10 15:27:36",
       "changedAt": "2026-12-10 15:27:36"
     },
@@ -12506,8 +12506,8 @@
       "archetype": "Parcel-Tongue Post",
       "archetypeId": 44,
       "contributor": "The Original Rough Cheddar",
-      "duelingbookId": 6092330,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6092330.jpg",
+      "duelingbookId": 6175337,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175337.jpg",
       "addedAt": "2026-12-10 15:27:36",
       "changedAt": "2026-12-10 15:27:36"
     },
@@ -12671,8 +12671,8 @@
       "archetype": "Parcel-Tongue Post",
       "archetypeId": 44,
       "contributor": "The Original Rough Cheddar",
-      "duelingbookId": 6092335,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6092335.jpg",
+      "duelingbookId": 6175335,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175335.jpg",
       "addedAt": "2026-12-10 15:27:36",
       "changedAt": "2026-12-10 15:27:36"
     },
@@ -19407,7 +19407,7 @@
       "cardListComplete": false,
       "featuredCardId": 937,
       "featuredCardName": "Parcel-Tongue Post - 1-Day Air",
-      "featuredImageUrl": "https://images.duelingbook.com/custom-pics/6000000/6092327.jpg",
+      "featuredImageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175336.jpg",
       "cards": [
         {
           "id": 937,
@@ -19427,8 +19427,8 @@
           "archetype": "Parcel-Tongue Post",
           "archetypeId": 44,
           "contributor": "The Original Rough Cheddar",
-          "duelingbookId": 6092327,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6092327.jpg",
+          "duelingbookId": 6175336,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175336.jpg",
           "addedAt": "2026-12-10 15:27:36",
           "changedAt": "2026-12-10 15:27:36"
         },
@@ -19471,8 +19471,8 @@
           "archetype": "Parcel-Tongue Post",
           "archetypeId": 44,
           "contributor": "The Original Rough Cheddar",
-          "duelingbookId": 6092330,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6092330.jpg",
+          "duelingbookId": 6175337,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175337.jpg",
           "addedAt": "2026-12-10 15:27:36",
           "changedAt": "2026-12-10 15:27:36"
         },
@@ -19636,8 +19636,8 @@
           "archetype": "Parcel-Tongue Post",
           "archetypeId": 44,
           "contributor": "The Original Rough Cheddar",
-          "duelingbookId": 6092335,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6092335.jpg",
+          "duelingbookId": 6175335,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175335.jpg",
           "addedAt": "2026-12-10 15:27:36",
           "changedAt": "2026-12-10 15:27:36"
         },
