@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T16:38:46.391Z",
+  "updatedAt": "2026-12-10T16:39:16.289Z",
   "cards": [
     {
       "id": 384,
@@ -11733,8 +11733,8 @@
       "archetype": "NetWRM",
       "archetypeId": 47,
       "contributor": "Brielieve In Cheesus",
-      "duelingbookId": 6045425,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6045425.jpg",
+      "duelingbookId": 6175434,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175434.jpg",
       "addedAt": "2026-12-10 16:36:01",
       "changedAt": "2026-12-10 16:36:01"
     },
@@ -19664,7 +19664,7 @@
       "cardListComplete": false,
       "featuredCardId": 950,
       "featuredCardName": "NetWRM - Defensive ICE WVRN",
-      "featuredImageUrl": "https://images.duelingbook.com/custom-pics/6000000/6045425.jpg",
+      "featuredImageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175434.jpg",
       "cards": [
         {
           "id": 950,
@@ -19683,8 +19683,8 @@
           "archetype": "NetWRM",
           "archetypeId": 47,
           "contributor": "Brielieve In Cheesus",
-          "duelingbookId": 6045425,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6045425.jpg",
+          "duelingbookId": 6175434,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175434.jpg",
           "addedAt": "2026-12-10 16:36:01",
           "changedAt": "2026-12-10 16:36:01"
         },
