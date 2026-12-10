@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T03:00:12.376Z",
+  "updatedAt": "2026-12-10T04:44:12.905Z",
   "cards": [
     {
       "id": 384,
@@ -34822,8 +34822,8 @@
       },
       {
         "name": "The Original Rough Cheddar",
-        "balance": 48,
-        "lifetimePoints": 309,
+        "balance": 52,
+        "lifetimePoints": 313,
         "matchWins": 10,
         "matchLosses": 7,
         "gamesWon": 23,
