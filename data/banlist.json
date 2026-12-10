@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T15:27:46.155Z",
+  "updatedAt": "2026-12-10T15:28:16.148Z",
   "cards": [
     {
       "id": 384,
@@ -12687,7 +12687,7 @@
       "levelRankLink": "Level 0",
       "atk": "0",
       "def": "0",
-      "text": "Set 1 \"Parcel-Tongue Post Package\" Spell from your Deck or GY to your opponent's field, and if you do, you can make your opponent reveal 1 random face-down Spell/Trap they control, then, immediately after this Chain ends if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it. If a \"Package\" Spell is sent from either field to your GY, while this card is in your GY: draw 1 card, then you can Set 1 \"Parcel-Tongue Post Package\" Spell from your hand to your opponent's field. You can only use each effect of \"Parcel-Tongue Post - Express Delivery\" once per turn.",
+      "text": "Activate 1 of the following effects, but you can only activate each of these effects of \"Parcel-Tongue Post - Express Delivery\" once per turn.\n● Set up to 2 \"Parcel-Tongue Post Package\" Spells from your hand to your opponent's field, and if you do, draw that many cards.\n● Set 1 \"Parcel-Tongue Post Package\" Spell from your Deck or GY to your opponent's field, and if you do, you can make your opponent reveal 1 random face-down Spell/Trap they control, then, immediately after this Chain ends, if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it.\nIf a \"Package\" Spell is sent from either field to your GY, while this card is in your GY: draw 1 card, then you can Set 1 \"Parcel-Tongue Post Package\" Spell from your hand to your opponent's field. You can only use each effect of \"Parcel-Tongue Post - Express Delivery\" once per turn.",
       "archetype": "Parcel-Tongue Post",
       "archetypeId": 44,
       "contributor": "The Original Rough Cheddar",
@@ -19652,7 +19652,7 @@
           "levelRankLink": "Level 0",
           "atk": "0",
           "def": "0",
-          "text": "Set 1 \"Parcel-Tongue Post Package\" Spell from your Deck or GY to your opponent's field, and if you do, you can make your opponent reveal 1 random face-down Spell/Trap they control, then, immediately after this Chain ends if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it. If a \"Package\" Spell is sent from either field to your GY, while this card is in your GY: draw 1 card, then you can Set 1 \"Parcel-Tongue Post Package\" Spell from your hand to your opponent's field. You can only use each effect of \"Parcel-Tongue Post - Express Delivery\" once per turn.",
+          "text": "Activate 1 of the following effects, but you can only activate each of these effects of \"Parcel-Tongue Post - Express Delivery\" once per turn.\n● Set up to 2 \"Parcel-Tongue Post Package\" Spells from your hand to your opponent's field, and if you do, draw that many cards.\n● Set 1 \"Parcel-Tongue Post Package\" Spell from your Deck or GY to your opponent's field, and if you do, you can make your opponent reveal 1 random face-down Spell/Trap they control, then, immediately after this Chain ends, if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it.\nIf a \"Package\" Spell is sent from either field to your GY, while this card is in your GY: draw 1 card, then you can Set 1 \"Parcel-Tongue Post Package\" Spell from your hand to your opponent's field. You can only use each effect of \"Parcel-Tongue Post - Express Delivery\" once per turn.",
           "archetype": "Parcel-Tongue Post",
           "archetypeId": 44,
           "contributor": "The Original Rough Cheddar",
