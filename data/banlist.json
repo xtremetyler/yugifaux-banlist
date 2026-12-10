@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T15:28:16.148Z",
+  "updatedAt": "2026-12-10T15:28:46.059Z",
   "cards": [
     {
       "id": 384,
@@ -12707,7 +12707,7 @@
       "levelRankLink": "Level 0",
       "atk": "0",
       "def": "0",
-      "text": "Tribute 1 \"Parcel-Tongue Post Courier\" you control; for each face-down Spell/Trap your opponent controls in a random order, they must reveal it, then, immediately after this Chain ends if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it. For each other card revealed this way, destroy it, unless your opponent pays 650 LP. You can only activate 1 \"Parcel-Tongue Post - Final Notice\" per turn.",
+      "text": "If you control a \"Parcel-Tongue Post Courier\": You can activate this Set card during your opponent's turn as if it were a Quick-Play Spell, but you must Tribute a Reptile monster to activate it. For each face-down Spell/Trap your opponent controls in a random order, they must reveal it, then, immediately after this Chain ends if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it. For each other card revealed this way, destroy it, unless your opponent pays 650 LP. then, if you activated this card by Tributing \"Parcel-Tongue Post Courier\", excavate the top 3 cards of your Deck and add 1 to your hand, then send the rest to the GY. You can only activate 1 \"Parcel-Tongue Post - Final Notice\" per turn.",
       "archetype": "Parcel-Tongue Post",
       "archetypeId": 44,
       "contributor": "The Original Rough Cheddar",
@@ -19672,7 +19672,7 @@
           "levelRankLink": "Level 0",
           "atk": "0",
           "def": "0",
-          "text": "Tribute 1 \"Parcel-Tongue Post Courier\" you control; for each face-down Spell/Trap your opponent controls in a random order, they must reveal it, then, immediately after this Chain ends if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it. For each other card revealed this way, destroy it, unless your opponent pays 650 LP. You can only activate 1 \"Parcel-Tongue Post - Final Notice\" per turn.",
+          "text": "If you control a \"Parcel-Tongue Post Courier\": You can activate this Set card during your opponent's turn as if it were a Quick-Play Spell, but you must Tribute a Reptile monster to activate it. For each face-down Spell/Trap your opponent controls in a random order, they must reveal it, then, immediately after this Chain ends if they revealed a card you own this way, it can be activated during the same turn it was Set and they must activate it. For each other card revealed this way, destroy it, unless your opponent pays 650 LP. then, if you activated this card by Tributing \"Parcel-Tongue Post Courier\", excavate the top 3 cards of your Deck and add 1 to your hand, then send the rest to the GY. You can only activate 1 \"Parcel-Tongue Post - Final Notice\" per turn.",
           "archetype": "Parcel-Tongue Post",
           "archetypeId": 44,
           "contributor": "The Original Rough Cheddar",
