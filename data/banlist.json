@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T16:36:16.426Z",
+  "updatedAt": "2026-12-10T16:37:16.409Z",
   "cards": [
     {
       "id": 384,
@@ -11945,8 +11945,8 @@
       "archetype": "NetWRM",
       "archetypeId": 47,
       "contributor": "Brielieve In Cheesus",
-      "duelingbookId": 6045370,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6045370.jpg",
+      "duelingbookId": 6175421,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175421.jpg",
       "addedAt": "2026-12-10 16:36:01",
       "changedAt": "2026-12-10 16:36:01"
     },
@@ -11968,8 +11968,8 @@
       "archetype": "NetWRM",
       "archetypeId": 47,
       "contributor": "Brielieve In Cheesus",
-      "duelingbookId": 6045374,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6045374.jpg",
+      "duelingbookId": 6175420,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175420.jpg",
       "addedAt": "2026-12-10 16:36:01",
       "changedAt": "2026-12-10 16:36:01"
     },
@@ -19895,8 +19895,8 @@
           "archetype": "NetWRM",
           "archetypeId": 47,
           "contributor": "Brielieve In Cheesus",
-          "duelingbookId": 6045370,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6045370.jpg",
+          "duelingbookId": 6175421,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175421.jpg",
           "addedAt": "2026-12-10 16:36:01",
           "changedAt": "2026-12-10 16:36:01"
         },
@@ -19918,8 +19918,8 @@
           "archetype": "NetWRM",
           "archetypeId": 47,
           "contributor": "Brielieve In Cheesus",
-          "duelingbookId": 6045374,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6045374.jpg",
+          "duelingbookId": 6175420,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6175420.jpg",
           "addedAt": "2026-12-10 16:36:01",
           "changedAt": "2026-12-10 16:36:01"
         }
