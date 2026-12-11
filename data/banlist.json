@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:20:53.541Z",
+  "updatedAt": "2026-12-11T15:21:23.473Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 12,
-      "registeredCardCount": 3,
+      "registeredCardCount": 4,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35534,6 +35534,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892785.jpg",
           "addedAt": "2026-12-11 15:20:24",
           "changedAt": "2026-12-11 15:20:24"
+        },
+        {
+          "id": 621,
+          "name": "Emotibear Share",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Beast",
+          "attribute": "LIGHT",
+          "levelRankLink": "Level 3",
+          "atk": "1000",
+          "def": "1000",
+          "text": "When your opponent activates a card effect that would add a card(s) from their Deck to their hand, except by drawing them (Quick Effect): You can discard this card from your hand; that activated effect becomes \"Each player draws 1 card.\"",
+          "duelingbookId": 5892792,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892792.jpg",
+          "addedAt": "2026-12-11 15:21:15",
+          "changedAt": "2026-12-11 15:21:15"
         }
       ]
     }
@@ -35580,7 +35596,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.636
+        "slacs": 11.659
       },
       {
         "name": "The Original Rough Cheddar",
