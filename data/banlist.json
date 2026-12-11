@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:32:23.544Z",
+  "updatedAt": "2026-12-11T15:32:53.526Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 13,
-      "registeredCardCount": 12,
+      "registeredCardCount": 13,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35674,6 +35674,21 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892767.jpg",
           "addedAt": "2026-12-11 15:32:08",
           "changedAt": "2026-12-11 15:32:08"
+        },
+        {
+          "id": 630,
+          "name": "Un-Bear-able Sadness",
+          "source": "custom",
+          "cardType": "Trap Card",
+          "spellTrapType": "Counter",
+          "levelRankLink": "Level 0",
+          "atk": "0",
+          "def": "0",
+          "text": "When a monster effect, or a Spell/Trap Card, is activated while you control an “Emotibear” Fusion Monster: Negate the activation, and if you do, each player draws 1 card, then each player draws 1 card for each “Emotibear” Fusion Monster you control. You can banish this card from your GY; Fusion Summon 1 “Emotibear” Fusion Monster from your Extra Deck, by shuffling its materials from your field and/or GY into the Deck, then each player draws 1 card for each card shuffled into the Deck by this effect. You can only use 1 “Un-Bear-able Sadness” effect per turn, and only once that turn.",
+          "duelingbookId": 5892741,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892741.jpg",
+          "addedAt": "2026-12-11 15:32:44",
+          "changedAt": "2026-12-11 15:32:44"
         }
       ]
     }
@@ -35720,7 +35735,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.83
+        "slacs": 11.849
       },
       {
         "name": "The Original Rough Cheddar",
