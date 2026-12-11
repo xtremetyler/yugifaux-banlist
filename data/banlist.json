@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:19:53.416Z",
+  "updatedAt": "2026-12-11T15:20:53.541Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 12,
-      "registeredCardCount": 2,
+      "registeredCardCount": 3,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35518,6 +35518,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892788.jpg",
           "addedAt": "2026-12-11 15:19:34",
           "changedAt": "2026-12-11 15:19:34"
+        },
+        {
+          "id": 620,
+          "name": "Emotibear Grumpy",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Beast",
+          "attribute": "LIGHT",
+          "levelRankLink": "Level 3",
+          "atk": "1000",
+          "def": "1000",
+          "text": "When your opponent declares an attack with an Attack Position Monster (Quick Effect): You can discard this card from your hand; change that Monster to face-down Defense Position, and if you do, each player draws 1 card.",
+          "duelingbookId": 5892785,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892785.jpg",
+          "addedAt": "2026-12-11 15:20:24",
+          "changedAt": "2026-12-11 15:20:24"
         }
       ]
     }
@@ -35564,7 +35580,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.612
+        "slacs": 11.636
       },
       {
         "name": "The Original Rough Cheddar",
