@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T16:11:54.154Z",
+  "updatedAt": "2026-12-11T17:17:24.020Z",
   "cards": [
     {
       "id": 384,
@@ -12937,7 +12937,7 @@
       "id": 932,
       "botCardId": 502,
       "name": "Parcel-Tongue Post — Express Delivery",
-      "status": "voting",
+      "status": "limeade",
       "source": "custom",
       "cardType": "Spell Card",
       "spellTrapType": "Quick-Play",
@@ -20176,7 +20176,7 @@
           "id": 932,
           "botCardId": 502,
           "name": "Parcel-Tongue Post — Express Delivery",
-          "status": "voting",
+          "status": "limeade",
           "source": "custom",
           "cardType": "Spell Card",
           "spellTrapType": "Quick-Play",
