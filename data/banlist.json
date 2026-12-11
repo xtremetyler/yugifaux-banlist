@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T16:03:23.754Z",
+  "updatedAt": "2026-12-11T16:09:53.800Z",
   "cards": [
     {
       "id": 384,
@@ -12728,7 +12728,7 @@
       "id": 924,
       "botCardId": 494,
       "name": "Parcel-Tongue Post - Central Distribution Hub",
-      "status": "voting",
+      "status": "limeade",
       "source": "custom",
       "cardType": "Xyz Monster",
       "monsterType": "Reptile",
@@ -12772,7 +12772,7 @@
       "id": 925,
       "botCardId": 495,
       "name": "Parcel-Tongue Post Courier",
-      "status": "voting",
+      "status": "unlimeade",
       "source": "custom",
       "cardType": "Effect Monster",
       "monsterType": "Reptile",
@@ -19967,7 +19967,7 @@
           "id": 924,
           "botCardId": 494,
           "name": "Parcel-Tongue Post - Central Distribution Hub",
-          "status": "voting",
+          "status": "limeade",
           "source": "custom",
           "cardType": "Xyz Monster",
           "monsterType": "Reptile",
@@ -20011,7 +20011,7 @@
           "id": 925,
           "botCardId": 495,
           "name": "Parcel-Tongue Post Courier",
-          "status": "voting",
+          "status": "unlimeade",
           "source": "custom",
           "cardType": "Effect Monster",
           "monsterType": "Reptile",
