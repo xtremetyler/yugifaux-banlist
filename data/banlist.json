@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:23:53.438Z",
+  "updatedAt": "2026-12-11T15:25:23.452Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 12,
-      "registeredCardCount": 7,
+      "registeredCardCount": 8,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35598,6 +35598,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5893062.jpg",
           "addedAt": "2026-12-11 15:23:40",
           "changedAt": "2026-12-11 15:23:40"
+        },
+        {
+          "id": 625,
+          "name": "Emotibear Lots-of-Luck",
+          "source": "custom",
+          "cardType": "Fusion Monster",
+          "monsterType": "Beast",
+          "attribute": "LIGHT",
+          "levelRankLink": "Level 6",
+          "atk": "2100",
+          "def": "2100",
+          "text": "2+ Monsters with the same type, Level, and attribute, but different names\nIf you have gained LP this turn, you can Special Summon this card (from your Extra Deck) by shuffling the above cards from your field and/or GY into your Deck. You can only Special Summon 1 \"Emotibear Lots-of-Luck\" this way per turn. If this card was Special Summoned by an effect that shuffled a card(s) into the Deck: Each player draws cards equal to the number shuffled in this way. Each time your opponent activates a card or effect that targets a card(s) you control, that effect becomes \"Each player draws 1 card\". Each time your opponent adds a card(s) to their hand, Gain 200 LP immediately after.",
+          "duelingbookId": 5893042,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5893042.jpg",
+          "addedAt": "2026-12-11 15:25:06",
+          "changedAt": "2026-12-11 15:25:06"
         }
       ]
     }
@@ -35644,7 +35660,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.726
+        "slacs": 11.748
       },
       {
         "name": "The Original Rough Cheddar",
