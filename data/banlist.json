@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T02:51:19.633Z",
+  "updatedAt": "2026-12-11T15:17:53.414Z",
   "cards": [
     {
       "id": 384,
@@ -35464,6 +35464,26 @@
           "changedAt": "2026-11-09 20:17:45"
         }
       ]
+    },
+    {
+      "id": 53,
+      "name": "Emotibear",
+      "creator": "Ewok A.K.A. Larte Nugs",
+      "status": "active",
+      "description": "🌈🧸 Meet the Emotibears!\n\nUp in the cotton-candy clouds, Share always makes two milkshakes, Funshine brings his own sunshine, and Grumpy would like five whole minutes without either of them. Together, they have one little rule for dueling. If somebody gets a card, everybody gets a card.\n\nActivate your favorite Spell? Wish closes her eyes, makes a wish, and suddenly its effect reads “Each player draws 1 card.” Swing at Grumpy? He rolls your monster face-down and goes back to sulking. Even he remembers to give you a card.\n\nWith Caring Fusion, these little bears join paws to bring out bigger friends like Lots-of-Luck and Harmony. And if your opponent still insists on picking a fight, there’s always The Emotibear Glare! Getting your cards shuffled back into the Deck stings a little less when six bears wave goodbye. 🌈",
+      "submittedAt": "2026-12-11 15:17:48",
+      "activatedAt": "2026-12-11 15:17:48",
+      "declaredCardCount": 12,
+      "registeredCardCount": 0,
+      "mainTypes": 3,
+      "extraCount": 2,
+      "baseClauses": 45,
+      "addedClauses": 0,
+      "totalClauses": 45,
+      "retirementsSeen": 0,
+      "retirementThreshold": 3,
+      "retirementRequired": false,
+      "cards": []
     }
   ],
   "dashboard": {
@@ -35506,9 +35526,9 @@
         "gamesWon": 33,
         "gamesLost": 40,
         "gamesDrawn": 0,
-        "archetypeId": null,
-        "archetypeName": null,
-        "slacs": 11.245
+        "archetypeId": 53,
+        "archetypeName": "Emotibear",
+        "slacs": 11.562
       },
       {
         "name": "The Original Rough Cheddar",
