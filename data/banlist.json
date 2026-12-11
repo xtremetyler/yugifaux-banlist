@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:23:23.439Z",
+  "updatedAt": "2026-12-11T15:23:53.438Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 12,
-      "registeredCardCount": 6,
+      "registeredCardCount": 7,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35582,6 +35582,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892802.jpg",
           "addedAt": "2026-12-11 15:23:07",
           "changedAt": "2026-12-11 15:23:07"
+        },
+        {
+          "id": 624,
+          "name": "Emotibear Harmony",
+          "source": "custom",
+          "cardType": "Fusion Monster",
+          "monsterType": "Beast",
+          "attribute": "LIGHT",
+          "levelRankLink": "Level 9",
+          "atk": "2700",
+          "def": "2700",
+          "text": "3+ Monsters with the same type, Level, and attribute, but different names \nIf you have gained LP this turn, you can Special Summon this card (from your Extra Deck) by shuffling the above cards from your field and/or GY into your Deck. You can only Special Summon 1 \"Emotibear Living Harmony\" this way per turn. While you control this face-up Monster, you have no maximum hand size. If this card was Special Summoned by an effect that shuffled a card(s) into the Deck: Each player draws cards equal to the number shuffled in this way. If this card leaves the field because of your opponent's card or effect: You can Special Summon any number of \"Emotibear\" Monsters from your hand with different names, and if you do, draw that many cards.",
+          "duelingbookId": 5893062,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5893062.jpg",
+          "addedAt": "2026-12-11 15:23:40",
+          "changedAt": "2026-12-11 15:23:40"
         }
       ]
     }
@@ -35628,7 +35644,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.704
+        "slacs": 11.726
       },
       {
         "name": "The Original Rough Cheddar",
