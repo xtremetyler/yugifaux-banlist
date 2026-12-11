@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:21:53.596Z",
+  "updatedAt": "2026-12-11T15:23:23.439Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 12,
-      "registeredCardCount": 5,
+      "registeredCardCount": 6,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35566,6 +35566,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892796.jpg",
           "addedAt": "2026-12-11 15:21:38",
           "changedAt": "2026-12-11 15:21:38"
+        },
+        {
+          "id": 623,
+          "name": "Emotibear Wish",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Beast",
+          "attribute": "LIGHT",
+          "levelRankLink": "Level 3",
+          "atk": "1000",
+          "def": "1000",
+          "text": "When your opponent activates a Spell card or the effect of a face-up Spell card already on the field (Quick Effect): You can discard this card from your hand; that activated effect becomes \"Each player draws 1 card.\"",
+          "duelingbookId": 5892802,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892802.jpg",
+          "addedAt": "2026-12-11 15:23:07",
+          "changedAt": "2026-12-11 15:23:07"
         }
       ]
     }
@@ -35612,7 +35628,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.682
+        "slacs": 11.704
       },
       {
         "name": "The Original Rough Cheddar",
