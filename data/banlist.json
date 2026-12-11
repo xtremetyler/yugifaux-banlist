@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:27:53.443Z",
+  "updatedAt": "2026-12-11T15:28:23.392Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 13,
-      "registeredCardCount": 9,
+      "registeredCardCount": 10,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35629,6 +35629,21 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892777.jpg",
           "addedAt": "2026-12-11 15:27:28",
           "changedAt": "2026-12-11 15:27:28"
+        },
+        {
+          "id": 627,
+          "name": "Sharing is Caring",
+          "source": "custom",
+          "cardType": "Spell Card",
+          "spellTrapType": "Quick-Play",
+          "levelRankLink": "Level 0",
+          "atk": "0",
+          "def": "0",
+          "text": "Shuffle up to 3 “Emotibear” monsters from your GY into the Deck, then apply these effects, based on the number shuffled into the Deck.\n● 1+: Gain 500 LP.\n● 2+: Each player gains 500 LP.\n● 3: Each player draws 2 cards.",
+          "duelingbookId": 5892758,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892758.jpg",
+          "addedAt": "2026-12-11 15:28:02",
+          "changedAt": "2026-12-11 15:28:02"
         }
       ]
     }
@@ -35675,7 +35690,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.769
+        "slacs": 11.79
       },
       {
         "name": "The Original Rough Cheddar",
