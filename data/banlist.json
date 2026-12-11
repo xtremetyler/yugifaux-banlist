@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:26:53.459Z",
+  "updatedAt": "2026-12-11T15:27:53.443Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 13,
-      "registeredCardCount": 8,
+      "registeredCardCount": 9,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35614,6 +35614,21 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5893042.jpg",
           "addedAt": "2026-12-11 15:25:06",
           "changedAt": "2026-12-11 15:25:06"
+        },
+        {
+          "id": 626,
+          "name": "The Kingdom of Caring",
+          "source": "custom",
+          "cardType": "Spell Card",
+          "spellTrapType": "Field",
+          "levelRankLink": "Level 0",
+          "atk": "0",
+          "def": "0",
+          "text": "When this card is activated: You can add 1 “Emotibear” monster from your Deck to your hand. “Emotibear” monsters you control cannot be destroyed by your opponents card effects. If you would gain LP by a card effect, gain twice that much LP instead. During your Main Phase: send any number of \"Emotibear\" cards from your hand to GY; each player draws that many cards. You can only use each effect of “The Kingdom of Caring” once per turn.",
+          "duelingbookId": 5892777,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892777.jpg",
+          "addedAt": "2026-12-11 15:27:28",
+          "changedAt": "2026-12-11 15:27:28"
         }
       ]
     }
@@ -35660,7 +35675,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.748
+        "slacs": 11.769
       },
       {
         "name": "The Original Rough Cheddar",
