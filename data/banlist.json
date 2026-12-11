@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T17:17:24.020Z",
+  "updatedAt": "2026-12-11T17:34:23.984Z",
   "cards": [
     {
       "id": 384,
@@ -7611,6 +7611,23 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/6000000/6089012.jpg",
       "addedAt": "2026-10-11 03:35:38",
       "changedAt": "2026-10-11 13:30:19"
+    },
+    {
+      "id": 951,
+      "name": "Heavy Slump",
+      "status": "unlimeade",
+      "source": "official",
+      "cardType": "Trap Card",
+      "monsterType": "Normal",
+      "spellTrapType": "Normal",
+      "text": "If your opponent has 8 or more cards in their hand: They shuffle their entire hand into the Deck, then draw 2 cards.",
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "passcode": "52417194",
+      "duelingbookId": 2115,
+      "imageUrl": "https://images.ygoprodeck.com/images/cards/52417194.jpg",
+      "officialUrl": "https://ygoprodeck.com/card/heavy-slump-4466",
+      "addedAt": "2026-12-11 17:33:59",
+      "changedAt": "2026-12-11 17:33:59"
     },
     {
       "id": 44,
@@ -35726,7 +35743,7 @@
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
-        "balance": 14,
+        "balance": 7,
         "lifetimePoints": 586,
         "matchWins": 12,
         "matchLosses": 18,
@@ -35735,7 +35752,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.849
+        "slacs": 11.89
       },
       {
         "name": "The Original Rough Cheddar",
