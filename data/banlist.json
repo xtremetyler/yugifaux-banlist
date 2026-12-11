@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T16:11:23.766Z",
+  "updatedAt": "2026-12-11T16:11:54.154Z",
   "cards": [
     {
       "id": 384,
@@ -12749,7 +12749,7 @@
       "id": 938,
       "botCardId": 508,
       "name": "Parcel-Tongue Post - Secret Insurance",
-      "status": "voting",
+      "status": "limeade",
       "source": "custom",
       "cardType": "Link Monster",
       "monsterType": "Reptile",
@@ -19988,7 +19988,7 @@
           "id": 938,
           "botCardId": 508,
           "name": "Parcel-Tongue Post - Secret Insurance",
-          "status": "voting",
+          "status": "limeade",
           "source": "custom",
           "cardType": "Link Monster",
           "monsterType": "Reptile",
