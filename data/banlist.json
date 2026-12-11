@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:32:53.526Z",
+  "updatedAt": "2026-12-11T16:03:23.754Z",
   "cards": [
     {
       "id": 384,
@@ -11888,7 +11888,7 @@
       "id": 942,
       "botCardId": 545,
       "name": "NetWRM Illegally Modified Cyberdeck MNDDRGN",
-      "status": "semi-limeade",
+      "status": "banned",
       "source": "custom",
       "cardType": "Spell Card",
       "spellTrapType": "Field",
@@ -19838,7 +19838,7 @@
           "id": 942,
           "botCardId": 545,
           "name": "NetWRM Illegally Modified Cyberdeck MNDDRGN",
-          "status": "semi-limeade",
+          "status": "banned",
           "source": "custom",
           "cardType": "Spell Card",
           "spellTrapType": "Field",
