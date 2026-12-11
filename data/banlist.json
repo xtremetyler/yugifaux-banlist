@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:17:53.414Z",
+  "updatedAt": "2026-12-11T15:18:53.501Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 12,
-      "registeredCardCount": 0,
+      "registeredCardCount": 1,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35483,7 +35483,27 @@
       "retirementsSeen": 0,
       "retirementThreshold": 3,
       "retirementRequired": false,
-      "cards": []
+      "featuredCardId": 618,
+      "featuredCardName": "Emotibear Cheer",
+      "featuredImageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892781.jpg",
+      "cards": [
+        {
+          "id": 618,
+          "name": "Emotibear Cheer",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Beast",
+          "attribute": "LIGHT",
+          "levelRankLink": "Level 3",
+          "atk": "1000",
+          "def": "1000",
+          "text": "When your opponent activates the effect of a face-up Monster on the field (Quick Effect): You can discard this card from your hand; change that Monster to face-down Defense Position, and if you do, that activated effect becomes; \"Each player draws 1 card.\"",
+          "duelingbookId": 5892781,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892781.jpg",
+          "addedAt": "2026-12-11 15:18:38",
+          "changedAt": "2026-12-11 15:18:38"
+        }
+      ]
     }
   ],
   "dashboard": {
@@ -35528,7 +35548,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.562
+        "slacs": 11.587
       },
       {
         "name": "The Original Rough Cheddar",
