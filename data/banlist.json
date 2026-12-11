@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T16:10:23.777Z",
+  "updatedAt": "2026-12-11T16:10:53.746Z",
   "cards": [
     {
       "id": 384,
@@ -12873,7 +12873,7 @@
       "id": 930,
       "botCardId": 500,
       "name": "Parcel-Tongue Post Package - SIGNATURE REQUIRED",
-      "status": "voting",
+      "status": "limeade",
       "source": "custom",
       "cardType": "Spell Card",
       "spellTrapType": "Quick-Play",
@@ -12893,7 +12893,7 @@
       "id": 931,
       "botCardId": 501,
       "name": "Parcel-Tongue Post Package - THIS SIDE UP",
-      "status": "voting",
+      "status": "limeade",
       "source": "custom",
       "cardType": "Spell Card",
       "spellTrapType": "Quick-Play",
@@ -20112,7 +20112,7 @@
           "id": 930,
           "botCardId": 500,
           "name": "Parcel-Tongue Post Package - SIGNATURE REQUIRED",
-          "status": "voting",
+          "status": "limeade",
           "source": "custom",
           "cardType": "Spell Card",
           "spellTrapType": "Quick-Play",
@@ -20132,7 +20132,7 @@
           "id": 931,
           "botCardId": 501,
           "name": "Parcel-Tongue Post Package - THIS SIDE UP",
-          "status": "voting",
+          "status": "limeade",
           "source": "custom",
           "cardType": "Spell Card",
           "spellTrapType": "Quick-Play",
