@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T15:29:23.393Z",
+  "updatedAt": "2026-12-11T15:32:23.544Z",
   "cards": [
     {
       "id": 384,
@@ -35474,7 +35474,7 @@
       "submittedAt": "2026-12-11 15:17:48",
       "activatedAt": "2026-12-11 15:17:48",
       "declaredCardCount": 13,
-      "registeredCardCount": 11,
+      "registeredCardCount": 12,
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
@@ -35659,6 +35659,21 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892769.jpg",
           "addedAt": "2026-12-11 15:28:56",
           "changedAt": "2026-12-11 15:28:56"
+        },
+        {
+          "id": 629,
+          "name": "The Emotibear Glare!",
+          "source": "custom",
+          "cardType": "Trap Card",
+          "spellTrapType": "Normal",
+          "levelRankLink": "Level 0",
+          "atk": "0",
+          "def": "0",
+          "text": "Target cards your opponent controls, up to the number of “Emotibear” Fusion Monsters you control, then target the same number of “Emotibear” monsters in your GY; shuffle all of those targets into the Deck, then each player draws cards equal to the number of cards shuffled into their Deck by this effect. You can banish this card from your GY; immediately after this effect resolves, Fusion Summon 1 “Emotibear” Fusion Monster from your Extra Deck, by shuffling its materials from your field and/or GY into the Deck, then each player draws 1 card for each card shuffled into the Deck by this effect. You can only use 1 “The Emotibear Glare!” effect per turn, and only once that turn.",
+          "duelingbookId": 5892767,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892767.jpg",
+          "addedAt": "2026-12-11 15:32:08",
+          "changedAt": "2026-12-11 15:32:08"
         }
       ]
     }
@@ -35705,7 +35720,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.81
+        "slacs": 11.83
       },
       {
         "name": "The Original Rough Cheddar",
