@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T17:34:23.984Z",
+  "updatedAt": "2026-12-12T05:56:28.199Z",
   "cards": [
     {
       "id": 384,
@@ -35713,20 +35713,20 @@
   "dashboard": {
     "seasonName": "Season 2",
     "seasonStart": "2026-09-21",
-    "confirmedMatchCount": 62,
+    "confirmedMatchCount": 63,
     "standings": [
       {
         "name": "Grizz A.K.A. Sherpapa",
-        "balance": 27,
-        "lifetimePoints": 690,
+        "balance": 29,
+        "lifetimePoints": 692,
         "matchWins": 24,
-        "matchLosses": 22,
-        "gamesWon": 58,
-        "gamesLost": 54,
+        "matchLosses": 23,
+        "gamesWon": 59,
+        "gamesLost": 56,
         "gamesDrawn": 0,
         "archetypeId": 51,
         "archetypeName": "Graypelt",
-        "slacs": 15.632
+        "slacs": 15.533
       },
       {
         "name": "Brielieve In Cheesus",
@@ -35766,9 +35766,33 @@
         "archetypeId": null,
         "archetypeName": null,
         "slacs": 7.525
+      },
+      {
+        "name": "forgoudaboutit",
+        "balance": 27,
+        "lifetimePoints": 193,
+        "matchWins": 5,
+        "matchLosses": 9,
+        "gamesWon": 13,
+        "gamesLost": 22,
+        "gamesDrawn": 0,
+        "archetypeId": 52,
+        "archetypeName": "Shining Moon Tarot",
+        "slacs": 5.951
       }
     ],
     "recentMatches": [
+      {
+        "id": 127,
+        "confirmedAt": "2026-12-12 05:56:24",
+        "replayUrl": "https://www.duelingbook.com/replay?id=1301874-87935287",
+        "reporter": "Grizz A.K.A. Sherpapa",
+        "opponent": "forgoudaboutit",
+        "reporterGames": 1,
+        "opponentGames": 2,
+        "reporterArchetype": "Graypelt",
+        "opponentArchetype": "Shining Moon Tarot"
+      },
       {
         "id": 126,
         "confirmedAt": "2026-12-10 02:57:26",
@@ -35845,20 +35869,20 @@
         "opponentGames": 2,
         "reporterArchetype": "Graypelt",
         "opponentArchetype": "Shining Moon Tarot"
-      },
-      {
-        "id": 119,
-        "confirmedAt": "2026-11-08 18:45:31",
-        "replayUrl": "https://www.duelingbook.com/replay?id=1388844-86987111",
-        "reporter": "Brielieve In Cheesus",
-        "opponent": "forgoudaboutit",
-        "reporterGames": 2,
-        "opponentGames": 0,
-        "reporterArchetype": "NetWRM",
-        "opponentArchetype": "Shining Moon Tarot"
       }
     ],
     "matchHistory": [
+      {
+        "id": 127,
+        "confirmedAt": "2026-12-12 05:56:24",
+        "replayUrl": "https://www.duelingbook.com/replay?id=1301874-87935287",
+        "reporter": "Grizz A.K.A. Sherpapa",
+        "opponent": "forgoudaboutit",
+        "reporterGames": 1,
+        "opponentGames": 2,
+        "reporterArchetype": "Graypelt",
+        "opponentArchetype": "Shining Moon Tarot"
+      },
       {
         "id": 126,
         "confirmedAt": "2026-12-10 02:57:26",
