@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-14T16:37:46.251Z",
+  "updatedAt": "2026-12-14T16:41:46.301Z",
   "cards": [
     {
       "id": 384,
@@ -13014,7 +13014,7 @@
       "id": 935,
       "botCardId": 505,
       "name": "Parcel-Tongue Post — Sign Here",
-      "status": "limeade",
+      "status": "unlimeade",
       "source": "custom",
       "cardType": "Spell Card",
       "spellTrapType": "Normal",
@@ -20253,7 +20253,7 @@
           "id": 935,
           "botCardId": 505,
           "name": "Parcel-Tongue Post — Sign Here",
-          "status": "limeade",
+          "status": "unlimeade",
           "source": "custom",
           "cardType": "Spell Card",
           "spellTrapType": "Normal",
