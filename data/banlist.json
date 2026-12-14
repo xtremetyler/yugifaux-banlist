@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-14T14:37:45.707Z",
+  "updatedAt": "2026-12-14T16:37:46.251Z",
   "cards": [
     {
       "id": 384,
@@ -35708,6 +35708,26 @@
           "changedAt": "2026-12-11 15:32:44"
         }
       ]
+    },
+    {
+      "id": 54,
+      "name": "DeathShade",
+      "creator": "The Original Rough Cheddar",
+      "status": "active",
+      "description": "",
+      "submittedAt": "2026-12-14 16:37:23",
+      "activatedAt": "2026-12-14 16:37:23",
+      "declaredCardCount": 19,
+      "registeredCardCount": 0,
+      "mainTypes": 3,
+      "extraCount": 2,
+      "baseClauses": 45,
+      "addedClauses": 0,
+      "totalClauses": 45,
+      "retirementsSeen": 0,
+      "retirementThreshold": 3,
+      "retirementRequired": false,
+      "cards": []
     }
   ],
   "dashboard": {
@@ -35763,9 +35783,9 @@
         "gamesWon": 23,
         "gamesLost": 18,
         "gamesDrawn": 0,
-        "archetypeId": null,
-        "archetypeName": null,
-        "slacs": 7.525
+        "archetypeId": 54,
+        "archetypeName": "DeathShade",
+        "slacs": 7.842
       },
       {
         "name": "forgoudaboutit",
