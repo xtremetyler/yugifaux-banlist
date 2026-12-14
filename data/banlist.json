@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-14T22:30:48.692Z",
+  "updatedAt": "2026-12-14T22:31:48.296Z",
   "cards": [
     {
       "id": 384,
@@ -35012,8 +35012,8 @@
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
-      "addedClauses": 11,
-      "totalClauses": 56,
+      "addedClauses": 12,
+      "totalClauses": 57,
       "retirementsSeen": 0,
       "retirementThreshold": 3,
       "retirementRequired": false,
