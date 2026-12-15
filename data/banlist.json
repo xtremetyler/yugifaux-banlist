@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-15T00:50:49.142Z",
+  "updatedAt": "2026-12-15T01:49:19.431Z",
   "cards": [
     {
       "id": 384,
@@ -7048,6 +7048,27 @@
       "imageUrl": "https://images.duelingbook.com/custom-pics/5900000/5995188.jpg",
       "addedAt": "2026-08-15 01:23:13",
       "changedAt": "2026-08-24 03:27:28"
+    },
+    {
+      "id": 952,
+      "name": "Gravekeeper's Watcher",
+      "status": "unlimeade",
+      "source": "official",
+      "cardType": "Effect Monster",
+      "monsterType": "Spellcaster",
+      "attribute": "DARK",
+      "levelRankLink": "Level 4",
+      "atk": "1000",
+      "def": "1000",
+      "text": "During either player's turn, when your opponent activates a Spell/Trap Card or monster effect that could make them discard when it resolves: You can send this card from your hand to the Graveyard; negate the activation, and if you do, destroy it.",
+      "archetype": "Gravekeeper's",
+      "contributor": "Ewok A.K.A. Larte Nugs",
+      "passcode": "26084285",
+      "duelingbookId": 1997,
+      "imageUrl": "https://images.ygoprodeck.com/images/cards/26084285.jpg",
+      "officialUrl": "https://ygoprodeck.com/card/gravekeeper-s-watcher-2246",
+      "addedAt": "2026-12-15 01:49:03",
+      "changedAt": "2026-12-15 01:49:03"
     },
     {
       "id": 753,
@@ -35763,7 +35784,7 @@
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
-        "balance": 8,
+        "balance": 1,
         "lifetimePoints": 587,
         "matchWins": 12,
         "matchLosses": 19,
@@ -35772,7 +35793,7 @@
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.943
+        "slacs": 11.981
       },
       {
         "name": "The Original Rough Cheddar",
