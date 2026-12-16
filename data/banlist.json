@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-16T20:46:02.876Z",
+  "updatedAt": "2026-12-16T20:47:02.947Z",
   "cards": [
     {
       "id": 384,
@@ -35033,8 +35033,8 @@
       "mainTypes": 3,
       "extraCount": 2,
       "baseClauses": 45,
-      "addedClauses": 14,
-      "totalClauses": 59,
+      "addedClauses": 16,
+      "totalClauses": 61,
       "retirementsSeen": 0,
       "retirementThreshold": 3,
       "retirementRequired": false,
@@ -35209,7 +35209,7 @@
           "duelingbookId": 6106485,
           "imageUrl": "https://images.duelingbook.com/custom-pics/6100000/6106485.jpg",
           "addedAt": "2026-11-03 04:56:17",
-          "changedAt": "2026-11-03 04:56:17"
+          "changedAt": "2026-12-16 20:47:00"
         },
         {
           "id": 601,
@@ -35758,8 +35758,8 @@
     "standings": [
       {
         "name": "Grizz A.K.A. Sherpapa",
-        "balance": 45,
-        "lifetimePoints": 708,
+        "balance": 47,
+        "lifetimePoints": 710,
         "matchWins": 27,
         "matchLosses": 23,
         "gamesWon": 65,
