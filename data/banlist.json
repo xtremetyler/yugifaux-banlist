@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-17T02:56:04.665Z",
+  "updatedAt": "2026-12-18T17:03:46.684Z",
   "cards": [
     {
       "id": 384,
@@ -35754,20 +35754,20 @@
   "dashboard": {
     "seasonName": "Season 2",
     "seasonStart": "2026-09-21",
-    "confirmedMatchCount": 66,
+    "confirmedMatchCount": 67,
     "standings": [
       {
         "name": "Grizz A.K.A. Sherpapa",
-        "balance": 47,
-        "lifetimePoints": 710,
-        "matchWins": 27,
+        "balance": 55,
+        "lifetimePoints": 718,
+        "matchWins": 28,
         "matchLosses": 23,
-        "gamesWon": 65,
+        "gamesWon": 67,
         "gamesLost": 57,
         "gamesDrawn": 0,
         "archetypeId": 51,
         "archetypeName": "Graypelt",
-        "slacs": 16.721
+        "slacs": 17.043
       },
       {
         "name": "Brielieve In Cheesus",
@@ -35784,16 +35784,16 @@
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
-        "balance": 3,
-        "lifetimePoints": 589,
+        "balance": 4,
+        "lifetimePoints": 590,
         "matchWins": 12,
-        "matchLosses": 20,
+        "matchLosses": 21,
         "gamesWon": 34,
-        "gamesLost": 44,
+        "gamesLost": 46,
         "gamesDrawn": 0,
         "archetypeId": 53,
         "archetypeName": "Emotibear",
-        "slacs": 11.889
+        "slacs": 11.74
       },
       {
         "name": "The Original Rough Cheddar",
@@ -35823,6 +35823,17 @@
       }
     ],
     "recentMatches": [
+      {
+        "id": 131,
+        "confirmedAt": "2026-12-18 17:03:26",
+        "replayUrl": "https://www.duelingbook.com/replay?id=862970-88097077",
+        "reporter": "Ewok A.K.A. Larte Nugs",
+        "opponent": "Grizz A.K.A. Sherpapa",
+        "reporterGames": 0,
+        "opponentGames": 2,
+        "reporterArchetype": "Emotibear",
+        "opponentArchetype": "Graypelt"
+      },
       {
         "id": 130,
         "confirmedAt": "2026-12-16 20:45:41",
@@ -35899,20 +35910,20 @@
         "opponentGames": 1,
         "reporterArchetype": "Legendary Swordsman",
         "opponentArchetype": "Graypelt"
-      },
-      {
-        "id": 123,
-        "confirmedAt": "2026-11-24 03:18:52",
-        "replayUrl": null,
-        "reporter": "Grizz A.K.A. Sherpapa",
-        "opponent": "Ewok A.K.A. Larte Nugs",
-        "reporterGames": 2,
-        "opponentGames": 0,
-        "reporterArchetype": "Graypelt",
-        "opponentArchetype": "Legendary Swordsman"
       }
     ],
     "matchHistory": [
+      {
+        "id": 131,
+        "confirmedAt": "2026-12-18 17:03:26",
+        "replayUrl": "https://www.duelingbook.com/replay?id=862970-88097077",
+        "reporter": "Ewok A.K.A. Larte Nugs",
+        "opponent": "Grizz A.K.A. Sherpapa",
+        "reporterGames": 0,
+        "opponentGames": 2,
+        "reporterArchetype": "Emotibear",
+        "opponentArchetype": "Graypelt"
+      },
       {
         "id": 130,
         "confirmedAt": "2026-12-16 20:45:41",
@@ -37076,6 +37087,11 @@
         "player": "Grizz A.K.A. Sherpapa",
         "achievementId": "iron-duelist",
         "earnedAt": "2026-12-16 20:45:41"
+      },
+      {
+        "player": "Grizz A.K.A. Sherpapa",
+        "achievementId": "last-stand",
+        "earnedAt": "2026-12-18 17:03:26"
       }
     ],
     "lifetimeCatalog": [
