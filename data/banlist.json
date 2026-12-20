@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-19T19:08:23.783Z",
+  "updatedAt": "2026-12-20T03:09:26.481Z",
   "cards": [
     {
       "id": 384,
@@ -35768,19 +35768,6 @@
         "archetypeId": 51,
         "archetypeName": "Graypelt",
         "slacs": 17.043
-      },
-      {
-        "name": "Brielieve In Cheesus",
-        "balance": 60,
-        "lifetimePoints": 242,
-        "matchWins": 12,
-        "matchLosses": 5,
-        "gamesWon": 25,
-        "gamesLost": 15,
-        "gamesDrawn": 0,
-        "archetypeId": null,
-        "archetypeName": null,
-        "slacs": 13.11
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
