@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-22T06:09:13.777Z",
+  "updatedAt": "2026-12-24T18:09:03.834Z",
   "cards": [
     {
       "id": 384,
@@ -35781,19 +35781,6 @@
         "archetypeId": 53,
         "archetypeName": "Emotibear",
         "slacs": 11.829
-      },
-      {
-        "name": "The Original Rough Cheddar",
-        "balance": 58,
-        "lifetimePoints": 319,
-        "matchWins": 10,
-        "matchLosses": 8,
-        "gamesWon": 23,
-        "gamesLost": 20,
-        "gamesDrawn": 0,
-        "archetypeId": 54,
-        "archetypeName": "DeathShade",
-        "slacs": 7.909
       }
     ],
     "recentMatches": [
