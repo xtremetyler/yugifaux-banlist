@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Platinum artwork pending">
+  <rect width="240" height="240" rx="28" fill="#151225"/>
+  <path d="M120 19 207 56v67c0 53-35 79-87 102-52-23-87-49-87-102V56z" fill="#392d55" stroke="#c8c5d8" stroke-width="7"/>
+  <path d="M120 41 188 70v52c0 40-25 60-68 80-43-20-68-40-68-80V70z" fill="#211a36" stroke="#8f7baa" stroke-width="3"/>
+  <text x="120" y="137" fill="#e7dafa" font-family="Georgia,serif" font-size="71" text-anchor="middle">?</text>
+  <text x="120" y="174" fill="#c8c5d8" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">ART COMING SOON</text>
+</svg>

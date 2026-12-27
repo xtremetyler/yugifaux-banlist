@@ -1,4 +1,4 @@
-const archiveState={archetypes:[],query:"",selected:null};
+const archiveState={archetypes:[],seasonStarts:[],query:"",selected:null};
 const archiveLabels={ephtear:"Ephtear",duelhalla:"Duelhalla","limb-faux":"Limb-Faux"};
 const archiveElements={
   search:document.querySelector("#archive-search"),updated:document.querySelector("#archive-updated"),total:document.querySelector("#archive-total"),
@@ -9,7 +9,11 @@ const archiveElements={
 
 function escapeHtml(value="") { return String(value).replace(/[&<>'"]/g,character=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"})[character]); }
 function dateLabel(value) { const normalized=/^\d{4}-\d{2}-\d{2}$/.test(value)?`${value}T00:00:00`:value; const date=new Date(normalized); return Number.isNaN(date.valueOf())?"Date unavailable":new Intl.DateTimeFormat(undefined,{dateStyle:"medium"}).format(date); }
-function seasonLabel(value) { const date=String(value||"").slice(0,10); return date&&date>="2026-09-21"?"Season 2":"Season 1"; }
+function seasonLabel(value) {
+  const date=String(value||"").slice(0,10);
+  const season=[...archiveState.seasonStarts].reverse().find(start=>date>=String(start.startUtc).slice(0,10));
+  return season?`Season ${season.number}`:"Season 1";
+}
 function cardTypeLine(card) { return [card.attribute,card.cardType,card.monsterType,card.abilities?.join(" · ")].filter(Boolean).join(" · ") || card.cardType || "Card details unavailable"; }
 function cardStats(card) { return [card.levelRankLink,card.atk!==undefined?`ATK ${card.atk}`:"",card.def!==undefined?`DEF ${card.def}`:""].filter(Boolean).join(" · "); }
 function statusLabel(status) { return ({banned:"Banned · 0",limeade:"Limeade · 1","semi-limeade":"Semi-Limeade · 2",unlimeade:"Un-Limeade · 3",voting:"Voting pending"})[status] || status; }
@@ -77,6 +81,7 @@ async function loadArchive(){
   try{
     const response=await fetch(`data/banlist.json?v=${Date.now()}`,{cache:"no-store"}); if(!response.ok)throw new Error(`HTTP ${response.status}`);
     const payload=await response.json(); archiveState.archetypes=Array.isArray(payload.archetypes)?payload.archetypes:[];
+    archiveState.seasonStarts=Array.isArray(payload.achievements?.seasonStarts)?payload.achievements.seasonStarts:[{number:2,startUtc:"2026-09-21 05:00:00"}];
     archiveElements.updated.textContent=payload.updatedAt?`Updated ${new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(new Date(payload.updatedAt))}`:"Archive loaded";
     archiveElements.total.textContent=`${archiveState.archetypes.length} archetype${archiveState.archetypes.length===1?"":"s"}`; renderArchive();
   }catch(error){console.error(error);archiveElements.error.hidden=false;archiveElements.search.hidden=true;archiveElements.updated.textContent="Archive unavailable";}
