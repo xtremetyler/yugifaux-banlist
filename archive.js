@@ -10,8 +10,11 @@ const archiveElements={
 function escapeHtml(value="") { return String(value).replace(/[&<>'"]/g,character=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"})[character]); }
 function dateLabel(value) { const normalized=/^\d{4}-\d{2}-\d{2}$/.test(value)?`${value}T00:00:00`:value; const date=new Date(normalized); return Number.isNaN(date.valueOf())?"Date unavailable":new Intl.DateTimeFormat(undefined,{dateStyle:"medium"}).format(date); }
 function seasonLabel(value) {
-  const date=String(value||"").slice(0,10);
-  const season=[...archiveState.seasonStarts].reverse().find(start=>date>=String(start.startUtc).slice(0,10));
+  const timestamp=String(value||"");
+  const fullTimestamp=/^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}/.test(timestamp);
+  const season=[...archiveState.seasonStarts].reverse().find(start=>fullTimestamp
+    ? Date.parse(`${timestamp.slice(0,19).replace(" ","T")}Z`)>=Date.parse(`${start.startUtc.replace(" ","T")}Z`)
+    : timestamp.slice(0,10)>=String(start.startUtc).slice(0,10));
   return season?`Season ${season.number}`:"Season 1";
 }
 function cardTypeLine(card) { return [card.attribute,card.cardType,card.monsterType,card.abilities?.join(" · ")].filter(Boolean).join(" · ") || card.cardType || "Card details unavailable"; }
