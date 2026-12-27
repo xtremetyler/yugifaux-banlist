@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-27T03:31:53.554Z",
+  "updatedAt": "2026-12-27T03:32:23.514Z",
   "cards": [
     {
       "id": 384,
@@ -3119,8 +3119,8 @@
       "archetype": "Emotibear",
       "archetypeId": 53,
       "contributor": "Ewok A.K.A. Larte Nugs",
-      "duelingbookId": 5892769,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892769.jpg",
+      "duelingbookId": 6200310,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6200310.jpg",
       "addedAt": "2026-12-27 03:29:25",
       "changedAt": "2026-12-27 03:29:25"
     },
@@ -15128,8 +15128,8 @@
       "archetype": "Emotibear",
       "archetypeId": 53,
       "contributor": "Ewok A.K.A. Larte Nugs",
-      "duelingbookId": 5892758,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892758.jpg",
+      "duelingbookId": 6200309,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6200309.jpg",
       "addedAt": "2026-12-27 03:29:25",
       "changedAt": "2026-12-27 03:29:25"
     },
@@ -16980,8 +16980,8 @@
       "archetype": "Emotibear",
       "archetypeId": 53,
       "contributor": "Ewok A.K.A. Larte Nugs",
-      "duelingbookId": 5892767,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892767.jpg",
+      "duelingbookId": 6200311,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6200311.jpg",
       "addedAt": "2026-12-27 03:29:25",
       "changedAt": "2026-12-27 03:29:25"
     },
@@ -19970,7 +19970,7 @@
       "cardListComplete": false,
       "featuredCardId": 963,
       "featuredCardName": "Caring Fusion",
-      "featuredImageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892769.jpg",
+      "featuredImageUrl": "https://images.duelingbook.com/custom-pics/6200000/6200310.jpg",
       "cards": [
         {
           "id": 963,
@@ -19987,8 +19987,8 @@
           "archetype": "Emotibear",
           "archetypeId": 53,
           "contributor": "Ewok A.K.A. Larte Nugs",
-          "duelingbookId": 5892769,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892769.jpg",
+          "duelingbookId": 6200310,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6200310.jpg",
           "addedAt": "2026-12-27 03:29:25",
           "changedAt": "2026-12-27 03:29:25"
         },
@@ -20175,8 +20175,8 @@
           "archetype": "Emotibear",
           "archetypeId": 53,
           "contributor": "Ewok A.K.A. Larte Nugs",
-          "duelingbookId": 5892758,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892758.jpg",
+          "duelingbookId": 6200309,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6200309.jpg",
           "addedAt": "2026-12-27 03:29:25",
           "changedAt": "2026-12-27 03:29:25"
         },
@@ -20195,8 +20195,8 @@
           "archetype": "Emotibear",
           "archetypeId": 53,
           "contributor": "Ewok A.K.A. Larte Nugs",
-          "duelingbookId": 5892767,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892767.jpg",
+          "duelingbookId": 6200311,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6200311.jpg",
           "addedAt": "2026-12-27 03:29:25",
           "changedAt": "2026-12-27 03:29:25"
         },
