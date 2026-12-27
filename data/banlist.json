@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-27T03:32:53.455Z",
+  "updatedAt": "2026-12-27T15:01:57.646Z",
   "cards": [
     {
       "id": 384,
@@ -5319,7 +5319,7 @@
       "id": 953,
       "botCardId": 618,
       "name": "Emotibear Cheer",
-      "status": "voting",
+      "status": "limeade",
       "source": "custom",
       "cardType": "Effect Monster",
       "monsterType": "Beast",
@@ -5331,8 +5331,8 @@
       "archetype": "Emotibear",
       "archetypeId": 53,
       "contributor": "Ewok A.K.A. Larte Nugs",
-      "duelingbookId": 5892781,
-      "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892781.jpg",
+      "duelingbookId": 6201002,
+      "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201002.jpg",
       "addedAt": "2026-12-27 03:29:25",
       "changedAt": "2026-12-27 03:29:25"
     },
@@ -19996,7 +19996,7 @@
           "id": 953,
           "botCardId": 618,
           "name": "Emotibear Cheer",
-          "status": "voting",
+          "status": "limeade",
           "source": "custom",
           "cardType": "Effect Monster",
           "monsterType": "Beast",
@@ -20008,8 +20008,8 @@
           "archetype": "Emotibear",
           "archetypeId": 53,
           "contributor": "Ewok A.K.A. Larte Nugs",
-          "duelingbookId": 5892781,
-          "imageUrl": "https://images.duelingbook.com/custom-pics/5800000/5892781.jpg",
+          "duelingbookId": 6201002,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201002.jpg",
           "addedAt": "2026-12-27 03:29:25",
           "changedAt": "2026-12-27 03:29:25"
         },
