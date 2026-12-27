@@ -9,6 +9,14 @@ const defaultLifetimeAchievements=[
   {id:"money-bags",name:"Money Bags",description:"Purchase the permanent Money Bags achievement from the Point Shop.",reward:10,imageUrl:"assets/achievements/money-bags.png"},
   {id:"season-1-platinum",name:"Season 1 Platinum",description:"Played at least one match during YugiFAUX Season 1. A permanent Founder achievement.",reward:4,imageUrl:"assets/achievements/season-1-platinum.png"},
 ];
+function withPlatinum(catalog,seasonName){
+  const number=Number(/^Season (\d+)$/.exec(seasonName)?.[1]);
+  if(!Number.isInteger(number)||number<2)return catalog;
+  const id=`season-${number}-platinum`;
+  if(catalog.some(item=>item.id===id))return catalog;
+  return [...catalog,{id,name:`Season ${number} Platinum`,description:`Earn all 15 regular achievements in Season ${number}.`,reward:30,
+    imageUrl:`assets/achievements/${number===2?"season-2-platinum.png":"platinum-pending.svg"}`}];
+}
 const escapeHtml=(value="")=>String(value).replace(/[&<>'"]/g,character=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"})[character]);
 const safeReplayUrl=value=>{try{const url=new URL(value);return url.protocol==="https:"&&["duelingbook.com","www.duelingbook.com"].includes(url.hostname.toLowerCase())&&["/replay","/replay.php"].includes(url.pathname.replace(/\/$/,""))?url.href:null;}catch{return null;}};
 const safeImageUrl=value=>{try{const url=new URL(value,location.href);return ["http:","https:"].includes(url.protocol)?url.href:null;}catch{return null;}};
@@ -98,7 +106,8 @@ async function loadProfiles(){
     if(mineRequested)showAccountStatus("Finding your league profile…","Checking the Discord account connected to this browser.");
     const response=await fetch(`data/banlist.json?v=${Date.now()}`,{cache:"no-store"});if(!response.ok)throw new Error(`HTTP ${response.status}`);const payload=await response.json();
     profileState.players=Array.isArray(payload.dashboard?.standings)?payload.dashboard.standings:[];profileState.active=Array.isArray(payload.activeArchetypes)?payload.activeArchetypes:[];profileState.retired=Array.isArray(payload.archetypes)?payload.archetypes:[];profileState.matches=Array.isArray(payload.dashboard?.matchHistory)?payload.dashboard.matchHistory:Array.isArray(payload.dashboard?.recentMatches)?payload.dashboard.recentMatches:[];
-    const catalog=Array.isArray(payload.achievements?.catalog)&&payload.achievements.catalog.length?payload.achievements.catalog:defaultAchievements;profileState.achievements=catalog.map(item=>item.id==="opening-act"?{...item,imageUrl:"assets/achievements/opening-act.png?v=2"}:item);profileState.achievementAwards=Array.isArray(payload.achievements?.awards)?payload.achievements.awards:[];profileState.lifetimeAchievements=Array.isArray(payload.achievements?.lifetimeCatalog)&&payload.achievements.lifetimeCatalog.length?payload.achievements.lifetimeCatalog:defaultLifetimeAchievements;profileState.lifetimeAchievementAwards=Array.isArray(payload.achievements?.lifetimeAwards)?payload.achievements.lifetimeAwards:[];profileState.seasonName=payload.dashboard?.seasonName||payload.achievements?.seasonName||"Current season";profileState.loaded=true;
+    profileState.seasonName=payload.dashboard?.seasonName||payload.achievements?.seasonName||"Current season";
+    const catalog=Array.isArray(payload.achievements?.catalog)&&payload.achievements.catalog.length?payload.achievements.catalog:defaultAchievements;profileState.achievements=withPlatinum(catalog,profileState.seasonName).map(item=>item.id==="opening-act"?{...item,imageUrl:"assets/achievements/opening-act.png?v=2"}:item);profileState.achievementAwards=Array.isArray(payload.achievements?.awards)?payload.achievements.awards:[];profileState.lifetimeAchievements=Array.isArray(payload.achievements?.lifetimeCatalog)&&payload.achievements.lifetimeCatalog.length?payload.achievements.lifetimeCatalog:defaultLifetimeAchievements;profileState.lifetimeAchievementAwards=Array.isArray(payload.achievements?.lifetimeAwards)?payload.achievements.lifetimeAwards:[];profileState.loaded=true;
     profileElements.updated.textContent=payload.updatedAt?`Updated ${new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(new Date(payload.updatedAt))}`:"Player records loaded";profileElements.total.textContent=`${profileState.players.length} player${profileState.players.length===1?"":"s"}`;renderRoster();
     const selected=params.get("player")||(mineRequested?localStorage.getItem("yugifaux-profile-name"):null);if(selected)openNamedProfile(selected);
   }catch(error){console.error(error);profileElements.error.hidden=false;profileElements.updated.textContent="Player profiles unavailable";}
