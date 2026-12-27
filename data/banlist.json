@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-27T15:02:57.410Z",
+  "updatedAt": "2026-12-27T15:03:27.371Z",
   "cards": [
     {
       "id": 384,
@@ -5382,7 +5382,7 @@
       "id": 959,
       "botCardId": 624,
       "name": "Emotibear Harmony",
-      "status": "voting",
+      "status": "limeade",
       "source": "custom",
       "cardType": "Fusion Monster",
       "monsterType": "Beast",
@@ -5403,7 +5403,7 @@
       "id": 960,
       "botCardId": 625,
       "name": "Emotibear Lots-of-Luck",
-      "status": "voting",
+      "status": "semi-limeade",
       "source": "custom",
       "cardType": "Fusion Monster",
       "monsterType": "Beast",
@@ -20059,7 +20059,7 @@
           "id": 959,
           "botCardId": 624,
           "name": "Emotibear Harmony",
-          "status": "voting",
+          "status": "limeade",
           "source": "custom",
           "cardType": "Fusion Monster",
           "monsterType": "Beast",
@@ -20080,7 +20080,7 @@
           "id": 960,
           "botCardId": 625,
           "name": "Emotibear Lots-of-Luck",
-          "status": "voting",
+          "status": "semi-limeade",
           "source": "custom",
           "cardType": "Fusion Monster",
           "monsterType": "Beast",
