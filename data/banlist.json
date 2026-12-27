@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-27T15:01:57.646Z",
+  "updatedAt": "2026-12-27T15:02:27.419Z",
   "cards": [
     {
       "id": 384,
@@ -5340,7 +5340,7 @@
       "id": 954,
       "botCardId": 619,
       "name": "Emotibear Funshine",
-      "status": "voting",
+      "status": "semi-limeade",
       "source": "custom",
       "cardType": "Effect Monster",
       "monsterType": "Beast",
@@ -5361,7 +5361,7 @@
       "id": 955,
       "botCardId": 620,
       "name": "Emotibear Grumpy",
-      "status": "voting",
+      "status": "unlimeade",
       "source": "custom",
       "cardType": "Effect Monster",
       "monsterType": "Beast",
@@ -20017,7 +20017,7 @@
           "id": 954,
           "botCardId": 619,
           "name": "Emotibear Funshine",
-          "status": "voting",
+          "status": "semi-limeade",
           "source": "custom",
           "cardType": "Effect Monster",
           "monsterType": "Beast",
@@ -20038,7 +20038,7 @@
           "id": 955,
           "botCardId": 620,
           "name": "Emotibear Grumpy",
-          "status": "voting",
+          "status": "unlimeade",
           "source": "custom",
           "cardType": "Effect Monster",
           "monsterType": "Beast",
