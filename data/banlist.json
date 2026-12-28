@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:26:37.157Z",
+  "updatedAt": "2026-12-28T20:27:07.097Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 11,
+      "registeredCardCount": 12,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36271,6 +36271,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201766.jpg",
           "addedAt": "2026-12-28 20:26:29",
           "changedAt": "2026-12-28 20:26:29"
+        },
+        {
+          "id": 642,
+          "name": "Red-Eyes Black Dragon of Friendship",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Dragon",
+          "attribute": "DARK",
+          "levelRankLink": "Level 7",
+          "atk": "2400",
+          "def": "2000",
+          "text": "If you draw this card while you control \"Grandpa's Deck\": You can reveal this card; excavate the top 3 cards of your Deck, then you can Fusion Summon 1 Fusion Monster that mentions \"Grandpa's Deck\" from your Extra Deck, using this card from your hand and 1 monster from your hand, field, or among the excavated cards as material, also place the remaining excavated cards on top of your Deck in any order. You can only use this effect of \"Red-Eyes Black Dragon of Friendship\" once per turn.",
+          "duelingbookId": 6201768,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201768.jpg",
+          "addedAt": "2026-12-28 20:26:53",
+          "changedAt": "2026-12-28 20:26:53"
         }
       ]
     }
@@ -36304,7 +36320,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 12.019
+        "slacs": 12.035
       }
     ],
     "recentMatches": [
