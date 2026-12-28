@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:14:07.161Z",
+  "updatedAt": "2026-12-28T20:14:36.910Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 0,
+      "registeredCardCount": 1,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36094,7 +36094,26 @@
       "retirementsSeen": 0,
       "retirementThreshold": 3,
       "retirementRequired": false,
-      "cards": []
+      "featuredCardId": 631,
+      "featuredCardName": "Grandpa's Deck",
+      "featuredImageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201757.jpg",
+      "cards": [
+        {
+          "id": 631,
+          "name": "Grandpa's Deck",
+          "source": "custom",
+          "cardType": "Spell Card",
+          "spellTrapType": "Continuous",
+          "levelRankLink": "Level 0",
+          "atk": "0",
+          "def": "0",
+          "text": "During your Main Phase: You can look at the top 5 cards of your Deck, place them on top of your Deck in any order, then draw 1 card. If your opponent Special Summons a monster(s) (except during the Damage Step): You can draw 1 card. You can only use one effect of \"Grandpa's Deck\" once per turn.",
+          "duelingbookId": 6201757,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201757.jpg",
+          "addedAt": "2026-12-28 20:14:21",
+          "changedAt": "2026-12-28 20:14:21"
+        }
+      ]
     }
   ],
   "dashboard": {
@@ -36126,7 +36145,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.823
+        "slacs": 11.842
       }
     ],
     "recentMatches": [
