@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-27T15:03:57.441Z",
+  "updatedAt": "2026-12-28T20:14:07.161Z",
   "cards": [
     {
       "id": 384,
@@ -36075,6 +36075,26 @@
       "retirementThreshold": 3,
       "retirementRequired": false,
       "cards": []
+    },
+    {
+      "id": 55,
+      "name": "Grandpa's Deck",
+      "creator": "Ewok A.K.A. Larte Nugs",
+      "status": "active",
+      "description": "“My grandpa's deck has no pathetic cards, Kaiba!”\n\nSome duelists rely on overwhelming power. Others rely on carefully calculated strategies. But when all hope seems lost, a true duelist puts their faith in the Heart of the Cards.\n\nGrandpa's Deck brings together some of the most iconic (and forgotten) monsters from Yugi's earliest adventures, reimagined with a modern competitive twist.\n\nCentered around the Continuous Spell Grandpa's Deck, this archetype manipulates the top of your Deck to prepare for whatever your opponent throws at you. Every Main Deck monster possesses an effect that activates when drawn, allowing you to strategically orchestrate your own Destiny Draws throughout both players' turns.\n\nHide your opponent's monsters beneath Magical Hats before unleashing Summoned Skull's devastating lightning, exchange a harmless Kuriboh Token for your opponent's strongest monster with Dark Magician, or unite Red-Eyes Black Dragon and Summoned Skull to bring forth Black Skull Dragon of Unbreakable Bonds!\n\nWith an emphasis on resource management, creative interactions, and unconventional removal, Grandpa's Deck rewards duelists who can think several draws ahead while adapting to the unexpected.\n\nEvery card has a purpose. Every draw is an opportunity. And even the most unlikely monster can become the hero of the duel.\n\nDo you believe in the Heart of the Cards?",
+      "submittedAt": "2026-12-28 20:13:49",
+      "activatedAt": "2026-12-28 20:13:49",
+      "declaredCardCount": 15,
+      "registeredCardCount": 0,
+      "mainTypes": 3,
+      "extraCount": 1,
+      "baseClauses": 45,
+      "addedClauses": 0,
+      "totalClauses": 45,
+      "retirementsSeen": 0,
+      "retirementThreshold": 3,
+      "retirementRequired": false,
+      "cards": []
     }
   ],
   "dashboard": {
@@ -36104,9 +36124,9 @@
         "gamesWon": 34,
         "gamesLost": 48,
         "gamesDrawn": 0,
-        "archetypeId": null,
-        "archetypeName": null,
-        "slacs": 11.554
+        "archetypeId": 55,
+        "archetypeName": "Grandpa's Deck",
+        "slacs": 11.823
       }
     ],
     "recentMatches": [
