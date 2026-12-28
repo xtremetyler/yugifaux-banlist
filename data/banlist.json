@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:25:07.037Z",
+  "updatedAt": "2026-12-28T20:25:37.043Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 8,
+      "registeredCardCount": 9,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36223,6 +36223,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201763.jpg",
           "addedAt": "2026-12-28 20:24:46",
           "changedAt": "2026-12-28 20:24:46"
+        },
+        {
+          "id": 639,
+          "name": "Giant Soldier of the Shattered Moon",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Rock",
+          "attribute": "EARTH",
+          "levelRankLink": "Level 3",
+          "atk": "1300",
+          "def": "2000",
+          "text": "If you draw this card while you control \"Grandpa's Deck\": You can reveal this card, then target 1 face-up Spell/Trap on the field; destroy it. You can only use this effect of \"Giant Soldier of the Shattered Moon\" once per turn.",
+          "duelingbookId": 6201764,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201764.jpg",
+          "addedAt": "2026-12-28 20:25:19",
+          "changedAt": "2026-12-28 20:25:19"
         }
       ]
     }
@@ -36256,7 +36272,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.969
+        "slacs": 11.986
       }
     ],
     "recentMatches": [
