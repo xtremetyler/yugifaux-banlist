@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:24:37.141Z",
+  "updatedAt": "2026-12-28T20:25:07.037Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 7,
+      "registeredCardCount": 8,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36207,6 +36207,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201762.jpg",
           "addedAt": "2026-12-28 20:24:23",
           "changedAt": "2026-12-28 20:24:23"
+        },
+        {
+          "id": 638,
+          "name": "Mystical Elf of the Sacred Forest",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Spellcaster",
+          "attribute": "LIGHT",
+          "levelRankLink": "Level 4",
+          "atk": "800",
+          "def": "2000",
+          "text": "If you draw this card: You can reveal this card, then target 1 monster in your GY that mentions \"Grandpa's Deck\", except \"Mystical Elf of the Sacred Forest\"; Special Summon it. You can only use this effect of \"Mystical Elf of the Sacred Forest\" once per turn.",
+          "duelingbookId": 6201763,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201763.jpg",
+          "addedAt": "2026-12-28 20:24:46",
+          "changedAt": "2026-12-28 20:24:46"
         }
       ]
     }
@@ -36240,7 +36256,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.952
+        "slacs": 11.969
       }
     ],
     "recentMatches": [
