@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:16:06.868Z",
+  "updatedAt": "2026-12-28T20:22:37.312Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 4,
+      "registeredCardCount": 5,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36159,6 +36159,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201760.jpg",
           "addedAt": "2026-12-28 20:15:50",
           "changedAt": "2026-12-28 20:15:50"
+        },
+        {
+          "id": 635,
+          "name": "Celtic Guardian, the Emerald Swordsman",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Warrior",
+          "attribute": "EARTH",
+          "levelRankLink": "Level 4",
+          "atk": "1400",
+          "def": "1200",
+          "text": "If you draw this card while you control \"Grandpa's Deck\": You can reveal this card; Special Summon it from your hand. During the Main Phase (Quick Effect): You can place 1 face-up non-Fusion Monster you control that mentions \"Grandpa's Deck\" on top of the Deck; Special Summon this card from your hand, and if you do, draw 1 card. You can only use each effect of \"Celtic Guardian, the Emerald Swordsman\" once per turn.",
+          "duelingbookId": 6201759,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201759.jpg",
+          "addedAt": "2026-12-28 20:22:22",
+          "changedAt": "2026-12-28 20:22:22"
         }
       ]
     }
@@ -36192,7 +36208,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.899
+        "slacs": 11.917
       }
     ],
     "recentMatches": [
