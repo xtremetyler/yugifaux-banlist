@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:27:36.991Z",
+  "updatedAt": "2026-12-28T20:28:07.024Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 13,
+      "registeredCardCount": 14,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36303,6 +36303,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201770.jpg",
           "addedAt": "2026-12-28 20:27:15",
           "changedAt": "2026-12-28 20:27:15"
+        },
+        {
+          "id": 644,
+          "name": "Black Skull Dragon of Unbreakable Bonds",
+          "source": "custom",
+          "cardType": "Fusion Monster",
+          "monsterType": "Dragon",
+          "attribute": "DARK",
+          "levelRankLink": "Level 9",
+          "atk": "3200",
+          "def": "2500",
+          "text": "1 Dragon monster + 1 Fiend monster\nIf this card is Fusion Summoned while you control \"Grandpa's Deck\": You can draw 2 cards. If you draw a card(s) (except during the Damage Step): You can return this card to the Extra Deck, then target 1 Dragon monster and 1 Fiend monster in your GY that both mention \"Grandpa's Deck\"; Special Summon both of them. You can only use each effect of \"Black Skull Dragon of Unbreakable Bonds\" once per turn.",
+          "duelingbookId": 6201771,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201771.jpg",
+          "addedAt": "2026-12-28 20:27:56",
+          "changedAt": "2026-12-28 20:27:56"
         }
       ]
     }
@@ -36336,7 +36352,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 12.051
+        "slacs": 12.066
       }
     ],
     "recentMatches": [
