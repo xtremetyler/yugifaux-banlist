@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:23:07.034Z",
+  "updatedAt": "2026-12-28T20:24:37.141Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 6,
+      "registeredCardCount": 7,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36191,6 +36191,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201761.jpg",
           "addedAt": "2026-12-28 20:22:57",
           "changedAt": "2026-12-28 20:22:57"
+        },
+        {
+          "id": 637,
+          "name": "Winged Dragon, Guardian of the Ancient Fortress",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Dragon",
+          "attribute": "WIND",
+          "levelRankLink": "Level 4",
+          "atk": "1400",
+          "def": "1200",
+          "text": "If you draw this card while you control \"Grandpa's Deck\": You can reveal this card; Special Summon it from your hand. During the Main Phase, if you control \"Grandpa's Deck\" (Quick Effect): You can Tribute this card; draw 1 card. You can only use each effect of \"Winged Dragon, Guardian of the Ancient Fortress\" once per turn.",
+          "duelingbookId": 6201762,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201762.jpg",
+          "addedAt": "2026-12-28 20:24:23",
+          "changedAt": "2026-12-28 20:24:23"
         }
       ]
     }
@@ -36224,7 +36240,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.935
+        "slacs": 11.952
       }
     ],
     "recentMatches": [
