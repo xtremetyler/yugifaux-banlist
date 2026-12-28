@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:28:07.024Z",
+  "updatedAt": "2026-12-28T20:29:07.035Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 14,
+      "registeredCardCount": 15,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36319,6 +36319,21 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201771.jpg",
           "addedAt": "2026-12-28 20:27:56",
           "changedAt": "2026-12-28 20:27:56"
+        },
+        {
+          "id": 645,
+          "name": "Grandpa's Magical Hats",
+          "source": "custom",
+          "cardType": "Trap Card",
+          "spellTrapType": "Normal",
+          "levelRankLink": "Level 0",
+          "atk": "0",
+          "def": "0",
+          "text": "Place 1 face-up non-Fusion Monster you control that mentions \"Grandpa's Deck\" on top of the Deck, then target up to 3 face-up monsters your opponent controls; change them to face-down Defense Position, then draw 1 card. You can only activate 1 \"Grandpa's Magical Hats\" per turn.",
+          "duelingbookId": 6201772,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201772.jpg",
+          "addedAt": "2026-12-28 20:28:45",
+          "changedAt": "2026-12-28 20:28:45"
         }
       ]
     }
@@ -36352,7 +36367,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 12.066
+        "slacs": 12.081
       }
     ],
     "recentMatches": [
