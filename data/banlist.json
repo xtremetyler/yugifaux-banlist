@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:15:36.903Z",
+  "updatedAt": "2026-12-28T20:16:06.868Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 3,
+      "registeredCardCount": 4,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36143,6 +36143,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201751.jpg",
           "addedAt": "2026-12-28 20:15:14",
           "changedAt": "2026-12-28 20:15:14"
+        },
+        {
+          "id": 634,
+          "name": "Beaver Warrior, the Valiant",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Beast-Warrior",
+          "attribute": "EARTH",
+          "levelRankLink": "Level 4",
+          "atk": "1200",
+          "def": "1500",
+          "text": "You can discard this card; add 1 \"Grandpa's Deck\" from your Deck to your hand. If you draw this card: You can reveal this card; Special Summon up to 2 Level 4 or lower monsters with different names that mention \"Grandpa's Deck\" from your hand, including this card, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Fusion Monsters. You can only use each effect of \"Beaver Warrior, the Valiant\" once per turn.",
+          "duelingbookId": 6201760,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201760.jpg",
+          "addedAt": "2026-12-28 20:15:50",
+          "changedAt": "2026-12-28 20:15:50"
         }
       ]
     }
@@ -36176,7 +36192,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.88
+        "slacs": 11.899
       }
     ],
     "recentMatches": [
