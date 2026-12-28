@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:25:37.043Z",
+  "updatedAt": "2026-12-28T20:26:07.131Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 9,
+      "registeredCardCount": 10,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36239,6 +36239,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201764.jpg",
           "addedAt": "2026-12-28 20:25:19",
           "changedAt": "2026-12-28 20:25:19"
+        },
+        {
+          "id": 640,
+          "name": "Big Shield Gardna, the Unyielding",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Warrior",
+          "attribute": "EARTH",
+          "levelRankLink": "Level 4",
+          "atk": "100",
+          "def": "2600",
+          "text": "If you draw this card while you control \"Grandpa's Deck\": You can reveal this card; Special Summon it from your hand in Defense Position, then you can change 1 face-up monster your opponent controls to face-down Defense Position. You can only use this effect of \"Big Shield Gardna, the Unyielding\" once per turn.",
+          "duelingbookId": 6201765,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201765.jpg",
+          "addedAt": "2026-12-28 20:25:45",
+          "changedAt": "2026-12-28 20:25:45"
         }
       ]
     }
@@ -36272,7 +36288,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.986
+        "slacs": 12.003
       }
     ],
     "recentMatches": [
