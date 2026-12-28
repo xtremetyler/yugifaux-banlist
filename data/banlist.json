@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:26:07.131Z",
+  "updatedAt": "2026-12-28T20:26:37.157Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 10,
+      "registeredCardCount": 11,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36255,6 +36255,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201765.jpg",
           "addedAt": "2026-12-28 20:25:45",
           "changedAt": "2026-12-28 20:25:45"
+        },
+        {
+          "id": 641,
+          "name": "Summoned Skull, the Thunderous Archfiend",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Fiend",
+          "attribute": "DARK",
+          "levelRankLink": "Level 6",
+          "atk": "2500",
+          "def": "1200",
+          "text": "If you draw this card while you control \"Grandpa's Deck\": You can reveal this card; Special Summon it from your hand. During the Main Phase (Quick Effect): You can place 1 other face-up non-Fusion Monster you control that mentions \"Grandpa's Deck\" on top of the Deck; destroy all Defense Position monsters your opponent controls. You can only use each effect of \"Summoned Skull, the Thunderous Archfiend\" once per turn.",
+          "duelingbookId": 6201766,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201766.jpg",
+          "addedAt": "2026-12-28 20:26:29",
+          "changedAt": "2026-12-28 20:26:29"
         }
       ]
     }
@@ -36288,7 +36304,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 12.003
+        "slacs": 12.019
       }
     ],
     "recentMatches": [
