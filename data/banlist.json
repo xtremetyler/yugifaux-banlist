@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:27:07.097Z",
+  "updatedAt": "2026-12-28T20:27:36.991Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 12,
+      "registeredCardCount": 13,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36287,6 +36287,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201768.jpg",
           "addedAt": "2026-12-28 20:26:53",
           "changedAt": "2026-12-28 20:26:53"
+        },
+        {
+          "id": 643,
+          "name": "Dark Magician, Soul of the Cards",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Spellcaster",
+          "attribute": "DARK",
+          "levelRankLink": "Level 7",
+          "atk": "2500",
+          "def": "2100",
+          "text": "If you draw this card while you control \"Grandpa's Deck\": You can reveal this card; Special Summon it from your hand. During the Main Phase, if you control \"Grandpa's Deck\" (Quick Effect): You can target 1 other face-up monster you control and 1 face-up monster your opponent controls; switch control of both monsters until the End Phase. You can only use each effect of \"Dark Magician, Soul of the Cards\" once per turn.",
+          "duelingbookId": 6201770,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201770.jpg",
+          "addedAt": "2026-12-28 20:27:15",
+          "changedAt": "2026-12-28 20:27:15"
         }
       ]
     }
@@ -36320,7 +36336,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 12.035
+        "slacs": 12.051
       }
     ],
     "recentMatches": [
