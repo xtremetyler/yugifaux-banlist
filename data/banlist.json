@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:15:06.981Z",
+  "updatedAt": "2026-12-28T20:15:36.903Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 2,
+      "registeredCardCount": 3,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36127,6 +36127,22 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201758.jpg",
           "addedAt": "2026-12-28 20:14:46",
           "changedAt": "2026-12-28 20:14:46"
+        },
+        {
+          "id": 633,
+          "name": "Kuriboh, the Faithful Companion",
+          "source": "custom",
+          "cardType": "Effect Monster",
+          "monsterType": "Fiend",
+          "attribute": "DARK",
+          "levelRankLink": "Level 1",
+          "atk": "300",
+          "def": "200",
+          "text": "(Quick Effect): You can discard this card; apply 1 of the following effects.\n● Place 1 \"Grandpa's Deck\" from your Deck face-up in your Spell & Trap Zone.\n● You take no effect damage for the rest of this turn.\nIf you draw this card while you control \"Grandpa's Deck\": You can reveal this card; Special Summon it from your hand, then Special Summon up to 2 \"Kuriboh Tokens\" (Fiend/DARK/Level 1/ATK 300/DEF 200) in Defense Position. These Tokens cannot be Tributed. You cannot Special Summon from the Extra Deck the turn you activate this effect, except Fusion Monsters.\nYou can only use each effect of \"Kuriboh, the Faithful Companion\" once per turn.",
+          "duelingbookId": 6201751,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201751.jpg",
+          "addedAt": "2026-12-28 20:15:14",
+          "changedAt": "2026-12-28 20:15:14"
         }
       ]
     }
@@ -36160,7 +36176,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.861
+        "slacs": 11.88
       }
     ],
     "recentMatches": [
