@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T20:14:36.910Z",
+  "updatedAt": "2026-12-28T20:15:06.981Z",
   "cards": [
     {
       "id": 384,
@@ -36085,7 +36085,7 @@
       "submittedAt": "2026-12-28 20:13:49",
       "activatedAt": "2026-12-28 20:13:49",
       "declaredCardCount": 15,
-      "registeredCardCount": 1,
+      "registeredCardCount": 2,
       "mainTypes": 3,
       "extraCount": 1,
       "baseClauses": 45,
@@ -36112,6 +36112,21 @@
           "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201757.jpg",
           "addedAt": "2026-12-28 20:14:21",
           "changedAt": "2026-12-28 20:14:21"
+        },
+        {
+          "id": 632,
+          "name": "Heart of the Cards",
+          "source": "custom",
+          "cardType": "Spell Card",
+          "spellTrapType": "Quick-Play",
+          "levelRankLink": "Level 0",
+          "atk": "0",
+          "def": "0",
+          "text": "If you control a card that mentions \"Grandpa's Deck\": Place 1 card from your hand on the bottom of the Deck and 1 monster that mentions \"Grandpa's Deck\" from your hand or face-up field on top of the Deck; draw 2 cards. You can only activate 1 \"Heart of the Cards\" per turn.",
+          "duelingbookId": 6201758,
+          "imageUrl": "https://images.duelingbook.com/custom-pics/6200000/6201758.jpg",
+          "addedAt": "2026-12-28 20:14:46",
+          "changedAt": "2026-12-28 20:14:46"
         }
       ]
     }
@@ -36145,7 +36160,7 @@
         "gamesDrawn": 0,
         "archetypeId": 55,
         "archetypeName": "Grandpa's Deck",
-        "slacs": 11.842
+        "slacs": 11.861
       }
     ],
     "recentMatches": [
