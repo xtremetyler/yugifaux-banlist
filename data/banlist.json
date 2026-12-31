@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-31T14:53:42.641Z",
+  "updatedAt": "2026-12-31T17:39:13.663Z",
   "cards": [
     {
       "id": 384,
@@ -36343,8 +36343,8 @@
     "standings": [
       {
         "name": "Grizz A.K.A. Sherpapa",
-        "balance": 63,
-        "lifetimePoints": 726,
+        "balance": 65,
+        "lifetimePoints": 728,
         "matchWins": 30,
         "matchLosses": 23,
         "gamesWon": 71,
