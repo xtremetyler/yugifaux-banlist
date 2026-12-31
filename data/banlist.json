@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-31T18:37:13.832Z",
+  "updatedAt": "2026-12-31T22:12:15.019Z",
   "cards": [
     {
       "id": 384,
@@ -36356,8 +36356,8 @@
       },
       {
         "name": "Ewok A.K.A. Larte Nugs",
-        "balance": 17,
-        "lifetimePoints": 603,
+        "balance": 22,
+        "lifetimePoints": 608,
         "matchWins": 12,
         "matchLosses": 23,
         "gamesWon": 35,
