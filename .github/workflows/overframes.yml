@@ -1,0 +1,30 @@
+name: Check overframes
+
+on:
+  push:
+    paths:
+      - 'overframes/**'
+      - 'tools/overframes/**'
+      - '.github/workflows/overframes.yml'
+  pull_request:
+    paths:
+      - 'overframes/**'
+      - 'tools/overframes/**'
+      - '.github/workflows/overframes.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: npm ci --prefix tools/overframes --ignore-scripts --no-audit --no-fund
+      - run: npm test --prefix tools/overframes

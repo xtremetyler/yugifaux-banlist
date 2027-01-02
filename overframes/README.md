@@ -1,13 +1,30 @@
 # YugiFaux custom overframes
 
-The Companion reads [manifest.json](manifest.json) from this folder on `main`. The file is also available at [the public website](https://xtremetyler.github.io/yugifaux-banlist/overframes/manifest.json). The demo maps [Polyflora Hexbloom](https://www.duelingbook.com/card?id=5945201) to [revision 2](5945201-v2.webp).
+Use the importer for every new card and replacement. It prepares a full-resolution WebP and updates [manifest.json](manifest.json) locally. Damned King Aldones stays on its approved [original JPEG](5995215-v1.jpg), revision 1. The importer refuses replacements for that ID.
 
-## Add or update a card
+## Import artwork
 
-1. Use the numeric ID from the DuelingBook card link.
-2. Save the full, text-free frame as `<id>-v<revision>.png` or `.webp` here. DuelingBook displays it at 813 × 1185 before scaling. Keep the name, attribute, stars, effect text, type, stats and scale numbers off the art. For Pendulum cards, align the scale gems with the native frame. The Companion keeps your gems visible and shows the native background behind the Pendulum effect so decorations cannot obscure the text.
-3. For large PNGs, use a full-resolution WebP delivery copy to shorten the first download. The current conversions use quality 92 and smart chroma subsampling. Check the rendered text and details before switching. Small JPEGs can stay as they are.
-4. Add an entry in `manifest.json` under `cards`. Use the absolute HTTPS URL in this website’s `/yugifaux-banlist/overframes/` directory. Use a positive integer revision and a new filename for each replacement. The Companion adds its own revision query.
-5. Publish the new images first and verify their Pages URLs with the revision query before publishing the manifest. The raw manifest can update before Pages deploys. Keep previous images available for players using a cached manifest. Choose **Check league data** to refresh immediately or wait for the 15-minute check.
+Run these commands from the website repository root with Node.js 24. Install the pinned encoder once per checkout.
 
-To withdraw an overframe, remove its entry. An empty `cards` object is valid. Avoid uploading private images here. Everything in this folder is public.
+```sh
+npm ci --prefix tools/overframes --ignore-scripts
+```
+
+Supply the DuelingBook card link or numeric ID and a path to a still PNG, JPEG or WebP. Replace both example values with the intended card and file.
+
+```sh
+node tools/overframes/add.js "https://www.duelingbook.com/card?id=1234567" "path/to/frame.png"
+node tools/overframes/check.js
+```
+
+The importer preserves the displayed dimensions and uses WebP quality 92 with smart chroma subsampling. Clean WebPs are copied without another compression pass. The next revision follows both the manifest and any existing files, including withdrawn cards. The input stays untouched. Keep private sources outside the public website.
+
+Use a full, text-free frame. DuelingBook draws it at 813 × 1185 before scaling. Leave space for the native name, attribute, stars, effect, type, stats and scale numbers. Align Pendulum gems with the native frame. Preview the result in the Companion and check that the text stays readable.
+
+## Publish in order
+
+1. Publish only the new `overframes/<id>-v<revision>.webp` first. Keep all previous images available for cached manifests.
+2. Once GitHub Pages deploys, verify the exact image URL printed by the importer, including its revision query.
+3. Publish `overframes/manifest.json`. The Companion reads this file directly from `main`, which can update faster than Pages. Choose **Check league data** or wait for the 15-minute refresh.
+
+To withdraw an overframe, remove its manifest entry. An empty `cards` object is valid. Run `npm test --prefix tools/overframes` for the importer tests and a check of all active files. The read-only GitHub check reports invalid mappings on pushes and pull requests. It does not rewrite uploads or publish files.
