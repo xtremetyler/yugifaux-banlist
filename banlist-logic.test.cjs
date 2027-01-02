@@ -18,6 +18,27 @@ function run(expression){
   return JSON.parse(JSON.stringify(sandbox.answer));
 }
 
+test("Edict loads its overframe by Duelingbook ID; other cards need no placeholder",async()=>{
+  const manifest=JSON.parse(readFileSync(join(__dirname,"overframes/manifest.json"),"utf8"));
+  let requests=0;
+  const sandbox={
+    fetch:async()=>{requests++;return {ok:true,json:async()=>manifest};},
+    document:{createElement:()=>({append(image){this.image=image;}})},
+    Image:class {set src(value){this.url=value;this.onload();}},
+    console,
+  };
+  vm.runInNewContext(source.slice(source.indexOf("let overframeManifest"),source.indexOf("function showCard(")),sandbox);
+  const links=[];
+  const container={isConnected:true,append:link=>links.push(link)};
+  await sandbox.appendOverframe({duelingbookId:6012052,name:"Edict"},container);
+  await sandbox.appendOverframe({duelingbookId:1},container);
+  await sandbox.appendOverframe({duelingbookId:6012052},{...container,isConnected:false});
+  assert.equal(requests,1);
+  assert.equal(links.length,1);
+  assert.equal(links[0].image.url,manifest.cards[6012052].imageUrl);
+  assert.equal(links[0].href,links[0].image.url);
+});
+
 test("level, rank, and link labels resolve to a shared numeric rating",()=>{
   const result=run(`[
     ratingValue({levelRankLink:"Level 8"}),

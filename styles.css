@@ -299,6 +299,10 @@ input:focus, select:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgb
 .dialog-close { position: sticky; float: right; top: 12px; z-index: 2; width: 38px; height: 38px; margin: 12px 12px -50px 0; color: var(--text); border: 1px solid var(--line); border-radius: 50%; background: rgba(9, 11, 17, .9); font-size: 1.5rem; cursor: pointer; }
 .dialog-card { display: grid; grid-template-columns: 240px 1fr; gap: 26px; padding: 28px; }
 .dialog-card > div:last-child { position: relative; }
+.dialog-card__images { display: flex; flex-direction: column; align-items: center; gap: 16px; min-width: 0; }
+.dialog-card__overframe { width: 100%; cursor: zoom-in; border-radius: 8px; }
+.dialog-card__overframe img { display: block; width: 100%; height: auto; border-radius: inherit; }
+.dialog-card__overframe:is(:hover, :focus-visible) { outline: 2px solid var(--gold); outline-offset: 3px; }
 .dialog-favorite-button { position: absolute; top: 0; right: 44px; width: 34px; height: 34px; font-size: 1.35rem; }
 .dialog-card__art { width: 100%; max-height: 350px; object-fit: contain; border-radius: 8px; background: #080a0e; }
 .dialog-card h2 { margin: 6px 44px 6px 0; font-size: 1.65rem; }
@@ -354,7 +358,7 @@ footer { margin-top: 64px; border-top: 1px solid var(--line); color: var(--muted
   .ban-card__media { min-height: 210px; }
   .ban-card__art { inset: 9px; width: calc(100% - 18px); height: calc(100% - 18px); }
   .dialog-card { grid-template-columns: 1fr; padding: 22px; }
-  .dialog-card__art { width: min(230px, 70%); margin: 0 auto; }
+  .dialog-card__art, .dialog-card__overframe { width: min(230px, 70%); margin: 0 auto; }
   .detail-grid { grid-template-columns: 1fr; }
   .footer__content { flex-direction: column; }
 }

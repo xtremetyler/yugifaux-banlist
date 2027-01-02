@@ -287,6 +287,35 @@ function renderCards() {
   bindFavoriteButtons(elements.grid);
 }
 
+let overframeManifest;
+async function appendOverframe(card, container) {
+  if (!card.duelingbookId) return;
+  try {
+    overframeManifest ??= fetch("overframes/manifest.json", { cache: "no-cache" })
+      .then(response => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      });
+    const { cards } = await overframeManifest;
+    const url = cards?.[card.duelingbookId]?.imageUrl;
+    if (!url || !container.isConnected) return;
+    const link = document.createElement("a");
+    link.className = "dialog-card__overframe";
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.title = "Open full-size overframe in a new tab";
+    const image = new Image();
+    image.alt = `${card.name} overframe — open full size`;
+    image.onload = () => container.append(link);
+    link.append(image);
+    image.src = url;
+  } catch (error) {
+    overframeManifest = undefined;
+    console.warn("Overframes unavailable", error);
+  }
+}
+
 function showCard(card) {
   if (!card) return;
   const links = [
@@ -295,7 +324,7 @@ function showCard(card) {
   ].filter(Boolean).join("");
 
   elements.dialogContent.innerHTML = `<article class="dialog-card" data-status="${escapeHtml(card.status)}">
-    <div>${imageMarkup(card, "dialog-card__art")}</div>
+    <div class="dialog-card__images">${imageMarkup(card, "dialog-card__art")}</div>
     <div>
       ${favoriteButton(card, "dialog-favorite-button")}
       <span class="dialog-card__status">${escapeHtml(statusText(card.status))}</span>
@@ -307,6 +336,7 @@ function showCard(card) {
     </div>
   </article>`;
   enableImageFallbacks(elements.dialogContent);
+  appendOverframe(card, elements.dialogContent.querySelector(".dialog-card__images"));
   bindFavoriteButtons(elements.dialogContent);
   if (!elements.dialog.open) elements.dialog.showModal();
 }
