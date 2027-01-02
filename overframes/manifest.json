@@ -2,40 +2,40 @@
   "schemaVersion": 1,
   "cards": {
     "5945201": {
-      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/5945201-v1.png",
-      "revision": 1
+      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/5945201-v2.webp",
+      "revision": 2
     },
     "5948442": {
-      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/5948442-v1.png",
-      "revision": 1
+      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/5948442-v2.webp",
+      "revision": 2
     },
     "5995215": {
       "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/5995215-v1.jpg",
       "revision": 1
     },
     "6006948": {
-      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6006948-v1.png",
-      "revision": 1
+      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6006948-v2.webp",
+      "revision": 2
     },
     "6012052": {
-      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6012052-v1.png",
-      "revision": 1
+      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6012052-v2.webp",
+      "revision": 2
     },
     "6038104": {
-      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6038104-v2.png",
-      "revision": 2
+      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6038104-v3.webp",
+      "revision": 3
     },
     "6066395": {
-      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6066395-v1.png",
-      "revision": 1
-    },
-    "6103859": {
-      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6103859-v2.png",
+      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6066395-v2.webp",
       "revision": 2
     },
+    "6103859": {
+      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6103859-v3.webp",
+      "revision": 3
+    },
     "6175432": {
-      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6175432-v1.png",
-      "revision": 1
+      "imageUrl": "https://xtremetyler.github.io/yugifaux-banlist/overframes/6175432-v2.webp",
+      "revision": 2
     }
   }
 }
